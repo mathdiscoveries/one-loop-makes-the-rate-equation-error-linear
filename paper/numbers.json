@@ -1,0 +1,466 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "standard error A",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error B",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error C",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error D",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error E",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 300",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 1000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 3000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error withLoop 10000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 300",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 300",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 1000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 1000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 3000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 3000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "standard error balanced 10000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "proved bound 10000",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "balanced.K100": {
+      "auxiliary": true,
+      "key": "balanced.K100",
+      "note": "",
+      "ratio": null,
+      "raw": "0.057",
+      "tex": "0.057",
+      "word": null
+    },
+    "balanced.K1000": {
+      "auxiliary": true,
+      "key": "balanced.K1000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.017",
+      "tex": "0.017",
+      "word": null
+    },
+    "balanced.K10000": {
+      "auxiliary": true,
+      "key": "balanced.K10000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.006",
+      "tex": "0.006",
+      "word": null
+    },
+    "balanced.K30": {
+      "auxiliary": true,
+      "key": "balanced.K30",
+      "note": "",
+      "ratio": null,
+      "raw": "0.105",
+      "tex": "0.105",
+      "word": null
+    },
+    "balanced.K300": {
+      "auxiliary": true,
+      "key": "balanced.K300",
+      "note": "",
+      "ratio": null,
+      "raw": "0.033",
+      "tex": "0.033",
+      "word": null
+    },
+    "balanced.K3000": {
+      "auxiliary": true,
+      "key": "balanced.K3000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.010",
+      "tex": "0.010",
+      "word": null
+    },
+    "gapA": {
+      "auxiliary": true,
+      "key": "gapA",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": null
+    },
+    "gapB": {
+      "auxiliary": true,
+      "key": "gapB",
+      "note": "",
+      "ratio": null,
+      "raw": "-19",
+      "tex": "-19",
+      "word": null
+    },
+    "gapC": {
+      "auxiliary": true,
+      "key": "gapC",
+      "note": "",
+      "ratio": null,
+      "raw": "104",
+      "tex": "104",
+      "word": null
+    },
+    "gapD": {
+      "auxiliary": true,
+      "key": "gapD",
+      "note": "",
+      "ratio": null,
+      "raw": "143",
+      "tex": "143",
+      "word": null
+    },
+    "gapE": {
+      "auxiliary": true,
+      "key": "gapE",
+      "note": "",
+      "ratio": null,
+      "raw": "142",
+      "tex": "142",
+      "word": null
+    },
+    "meanA": {
+      "auxiliary": false,
+      "key": "meanA",
+      "note": "",
+      "ratio": null,
+      "raw": "301",
+      "tex": "301",
+      "word": null
+    },
+    "meanB": {
+      "auxiliary": false,
+      "key": "meanB",
+      "note": "",
+      "ratio": null,
+      "raw": "216",
+      "tex": "216",
+      "word": null
+    },
+    "meanC": {
+      "auxiliary": false,
+      "key": "meanC",
+      "note": "",
+      "ratio": null,
+      "raw": "199",
+      "tex": "199",
+      "word": null
+    },
+    "meanD": {
+      "auxiliary": false,
+      "key": "meanD",
+      "note": "",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": null
+    },
+    "meanE": {
+      "auxiliary": false,
+      "key": "meanE",
+      "note": "",
+      "ratio": null,
+      "raw": "199",
+      "tex": "199",
+      "word": null
+    },
+    "odeA": {
+      "auxiliary": false,
+      "key": "odeA",
+      "note": "",
+      "ratio": null,
+      "raw": "301",
+      "tex": "301",
+      "word": null
+    },
+    "odeB": {
+      "auxiliary": false,
+      "key": "odeB",
+      "note": "",
+      "ratio": null,
+      "raw": "234",
+      "tex": "234",
+      "word": null
+    },
+    "odeC": {
+      "auxiliary": false,
+      "key": "odeC",
+      "note": "",
+      "ratio": null,
+      "raw": "95",
+      "tex": "95",
+      "word": null
+    },
+    "odeD": {
+      "auxiliary": false,
+      "key": "odeD",
+      "note": "",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": null
+    },
+    "odeE": {
+      "auxiliary": false,
+      "key": "odeE",
+      "note": "",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": null
+    },
+    "paths": {
+      "auxiliary": false,
+      "key": "paths",
+      "note": "",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": null
+    },
+    "seA": {
+      "auxiliary": true,
+      "key": "seA",
+      "note": "",
+      "ratio": null,
+      "raw": "0.65",
+      "tex": "0.65",
+      "word": null
+    },
+    "seB": {
+      "auxiliary": true,
+      "key": "seB",
+      "note": "",
+      "ratio": null,
+      "raw": "0.46",
+      "tex": "0.46",
+      "word": null
+    },
+    "seC": {
+      "auxiliary": true,
+      "key": "seC",
+      "note": "",
+      "ratio": null,
+      "raw": "0.43",
+      "tex": "0.43",
+      "word": null
+    },
+    "seD": {
+      "auxiliary": true,
+      "key": "seD",
+      "note": "",
+      "ratio": null,
+      "raw": "0.43",
+      "tex": "0.43",
+      "word": null
+    },
+    "seE": {
+      "auxiliary": true,
+      "key": "seE",
+      "note": "",
+      "ratio": null,
+      "raw": "0.42",
+      "tex": "0.42",
+      "word": null
+    },
+    "shareA": {
+      "auxiliary": true,
+      "key": "shareA",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": null
+    },
+    "shareB": {
+      "auxiliary": true,
+      "key": "shareB",
+      "note": "",
+      "ratio": null,
+      "raw": "-2",
+      "tex": "-2",
+      "word": null
+    },
+    "shareC": {
+      "auxiliary": true,
+      "key": "shareC",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": null
+    },
+    "shareD": {
+      "auxiliary": true,
+      "key": "shareD",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": null
+    },
+    "shareE": {
+      "auxiliary": true,
+      "key": "shareE",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": null
+    },
+    "withLoop.K100": {
+      "auxiliary": true,
+      "key": "withLoop.K100",
+      "note": "",
+      "ratio": null,
+      "raw": "0.069",
+      "tex": "0.069",
+      "word": null
+    },
+    "withLoop.K1000": {
+      "auxiliary": true,
+      "key": "withLoop.K1000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.143",
+      "tex": "0.143",
+      "word": null
+    },
+    "withLoop.K10000": {
+      "auxiliary": true,
+      "key": "withLoop.K10000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.211",
+      "tex": "0.211",
+      "word": null
+    },
+    "withLoop.K30": {
+      "auxiliary": true,
+      "key": "withLoop.K30",
+      "note": "",
+      "ratio": null,
+      "raw": "0.072",
+      "tex": "0.072",
+      "word": null
+    },
+    "withLoop.K300": {
+      "auxiliary": true,
+      "key": "withLoop.K300",
+      "note": "",
+      "ratio": null,
+      "raw": "0.099",
+      "tex": "0.099",
+      "word": null
+    },
+    "withLoop.K3000": {
+      "auxiliary": true,
+      "key": "withLoop.K3000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.180",
+      "tex": "0.180",
+      "word": null
+    }
+  }
+}
