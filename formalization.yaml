@@ -1,0 +1,511 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution
+  description: Molecules of d species are made at constant rates k_i>0 with sum K, diluted at rate 1 and removed in pairs
+    at mass-action rates. E[T] is the stationary mean of the total copy number and T_ode the total of the positive solution
+    of the rate equations. Under_G(K) is the supremum of E[T] - T_ode over all synthesis rates with sum K and all pair-removal
+    rates that are positive exactly on the edges of the graph G, where a loop is a species that reacts with itself. For
+    a loopless star with at least two leaves, Under_G(K) differs from sqrt(K/pi) by at most 202 for K>=30000. With one
+    loop added at any vertex, the lower limit of Under_G(K)/K as K tends to infinity is at least 1/6728. The same holds
+    for every connected graph with a loop and at least three vertices, and Under_G(K)<=K for every K>0. The constants
+    are not claimed to be optimal. Lean proves 8 of 8 compared statements without external hypotheses. Generated and
+    checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/one-loop-makes-the-rate-equation-error-linear
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - math.PR
+  - q-bio.MN
+  msc2020:
+  - 60J28
+  - 92C42
+  - 60K25
+sources:
+- title: One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25694550"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25694550"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "Companion page and paper. The eight compared theorems formalize the paper's Theorems 3 to 7, its Corollary 8 and its Propositions 1 and 2. Three earlier works by the same author state parts of these results. The rate equation undercounts mean totals on star-loop forests by sqrt(pK/pi) + O(1) states the square-root law for stars. A factor-two flux law and dimensional thresholds for rate-equation error in a growing cell gives, for every number of species from three on, networks of the pattern F1 for which the lower limit of the undercount over K is at least 1/3. An all-or-nothing law for rate-equation error in pairwise co-removal networks states that the lower limit of Under_G(K)/K is at least 1/3 for every graph G that contains the pattern F1. They have no public address and are listed under related_formalizations, with what is adapted from each. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/one-loop-makes-the-rate-equation-error-linear."
+- title: An all-or-nothing law for rate-equation error in pairwise co-removal networks
+  authors:
+  - Tyler B. Hughes
+  id: growing-cell-ode-accuracy-dimensional-thresholds-synthesis
+  type: paper
+  location: Unpublished manuscript "An all-or-nothing law for rate-equation error in pairwise co-removal networks",
+    proposition "A linear underestimate"
+  relationship: independently-proves
+  author_endorsement: participated
+  note: The F1 case of linear_undercount independently proves the proposition "A linear underestimate". For every finite
+    graph G that contains a path on three distinct vertices with a loop at an end vertex, the lower limit of Under_G(K)/K
+    as K tends to infinity is at least 1/3. The earlier manuscript proves this in writing only. The Lean proof here uses
+    a different argument. The identifier is the slug of that manuscript and keeps the name of the question
+    from which it began. The work whose identifier ends in thresholds-prove is another one.
+- title: Validity of rate equation results for reaction rates in reaction networks with fluctuations
+  authors:
+  - Adina Lederhendler
+  - Ofer Biham
+  id: https://doi.org/10.1103/PhysRevE.78.041105
+  type: paper
+  location: https://doi.org/10.1103/PhysRevE.78.041105
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 78, 041105 (2008). It studies when rate equations give the reaction rates of networks with
+    fluctuations. Only the abstract was read.
+- title: 'An effective rate equation approach to reaction kinetics in small volumes: Theory and application to biochemical
+    reactions in nonequilibrium steady-state conditions'
+  authors:
+  - Ramon Grima
+  id: https://doi.org/10.1063/1.3454685
+  type: paper
+  location: doi:10.1063/1.3454685
+  relationship: background
+  author_endorsement: n/a
+  note: The Journal of Chemical Physics 133 (2010). It corrects rate equations for small volumes.
+    Only the abstract was read.
+- title: 'Regulation by small RNAs via coupled degradation: mean-field and variational approaches'
+  authors:
+  - Thierry Platini
+  - Tao Jia
+  - Rahul V. Kulkarni
+  id: https://arxiv.org/abs/1102.3991
+  type: paper
+  location: arXiv:1102.3991, https://doi.org/10.1103/PhysRevE.84.021928
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 84, 021928 (2011). It treats two species that degrade each other by mean-field and variational
+    approximations.
+- title: Exact results for hydrogen recombination on dust grain surfaces
+  authors:
+  - Ofer Biham
+  - Azi Lipshtat
+  id: https://arxiv.org/abs/cond-mat/0208550
+  type: paper
+  location: arXiv:cond-mat/0208550, https://doi.org/10.1103/PhysRevE.66.056103
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 66, 056103 (2002). It solves the stationary master equation of one species with pair removal.
+- title: Matching Impatient and Heterogeneous Demand and Supply
+  authors:
+  - Angelos Aveklouris
+  - Levi DeValve
+  - Maximiliano Stock
+  - Amy R. Ward
+  id: https://arxiv.org/abs/2102.02710
+  type: paper
+  location: arXiv:2102.02710, Appendix B, https://doi.org/10.1287/opre.2022.0005
+  relationship: background
+  author_endorsement: n/a
+  note: Operations Research 73 (2025), 1637-1658. Appendix B computes the stationary law of the signed queue length when
+    one demand class and one supply class are matched at once and leave at a constant rate. This is the case of one edge
+    with an infinite pair-removal rate. The constant sqrt(K/pi) for one edge with equal synthesis rates can be recovered
+    from this law. The present package treats finite rates.
+- title: 'Matching Queues with Reneging: a Product Form Solution'
+  authors:
+  - Francisco Castro
+  - Hamid Nazerzadeh
+  - Chiwei Yan
+  id: https://arxiv.org/abs/2005.10728
+  type: paper
+  location: arXiv:2005.10728, https://doi.org/10.1007/s11134-020-09662-y
+  relationship: background
+  author_endorsement: n/a
+  note: It gives product forms for the stationary laws of matching queues in which waiting items leave.
+- title: Diffusion Approximations for Double-ended Queues with Reneging in Heavy Traffic
+  authors:
+  - Xin Liu
+  id: https://arxiv.org/abs/1607.01744
+  type: paper
+  location: arXiv:1607.01744
+  relationship: background
+  author_endorsement: n/a
+  note: Theorem 4.3 gives the stationary law of the limit diffusion of a queue with two sides whose items leave after
+    a random time.
+- title: 'Stability in stochastic hypergraph matching III: general reneging'
+  authors:
+  - Doan Dai Nguyen
+  - Ana Bušić
+  id: https://arxiv.org/abs/2609.15532
+  type: paper
+  location: arXiv:2609.15532
+  relationship: background
+  author_endorsement: n/a
+  note: It studies the stability of matching models in which waiting items leave.
+- title: A fluid approximation for a matching model with general reneging distributions
+  authors:
+  - Angelos Aveklouris
+  - Amber L. Puha
+  - Amy R. Ward
+  id: https://doi.org/10.1007/s11134-023-09892-w
+  type: paper
+  location: https://doi.org/10.1007/s11134-023-09892-w
+  relationship: background
+  author_endorsement: n/a
+  note: Queueing Systems 106 (2024), 199-238. It treats fluid limits and invariant states of matching queues in which
+    waiting items leave.
+- title: 'Multi-species stochastic models: small RNA regulation of gene expression'
+  authors:
+  - Vlad Elgart
+  id: https://arxiv.org/abs/0910.2278
+  type: paper
+  location: arXiv:0910.2278
+  relationship: background
+  author_endorsement: n/a
+  note: It treats two species that remove each other, with synthesis in bursts.
+- title: Stochastic Modeling of Gene Regulation by Noncoding Small RNAs in the Strong Interaction Limit
+  authors:
+  - Niraj Kumar
+  - Kourosh Zarringhalam
+  - Rahul V. Kulkarni
+  id: https://doi.org/10.1016/j.bpj.2018.04.044
+  type: paper
+  location: https://doi.org/10.1016/j.bpj.2018.04.044
+  relationship: background
+  author_endorsement: n/a
+  note: Biophysical Journal 114 (2018), 2530-2539. It derives the steady-state generating function of the joint law of
+    two species that degrade each other, in the limit of strong interaction. The abstract was read, and one passage of
+    the text, which says that this generating function can be written explicitly. The present package
+    treats finite rates.
+- title: Stochastic modeling of regulation of gene expression by multiple small RNAs
+  authors:
+  - Charles Baker
+  - Tao Jia
+  - Rahul V. Kulkarni
+  id: https://arxiv.org/abs/1101.5861
+  type: paper
+  location: arXiv:1101.5861, doi:10.1103/PhysRevE.85.061915
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 85, 061915 (2012). It models one messenger RNA that binds one of several small RNAs. The
+    interaction diagram is a star, but the amounts of the small RNAs are taken as constant, so the messenger RNA switches
+    between states at constant rates. In the stars here the count of every leaf fluctuates and pairs are removed together.
+- title: Modeling competing endogenous RNAs networks
+  authors:
+  - Carla Bosia
+  - Andrea Pagnani
+  - Riccardo Zecchina
+  id: https://arxiv.org/abs/1210.2336
+  type: paper
+  location: arXiv:1210.2336
+  relationship: background
+  author_endorsement: n/a
+  note: It studies networks of RNA species that compete for common microRNAs.
+- title: How accurate are the non-linear chemical Fokker-Planck and chemical Langevin equations?
+  authors:
+  - Ramon Grima
+  - Philipp Thomas
+  - Arthur V. Straube
+  id: https://arxiv.org/abs/1106.4891
+  type: paper
+  location: arXiv:1106.4891, https://doi.org/10.1063/1.3625958
+  relationship: background
+  author_endorsement: n/a
+  note: Journal of Chemical Physics 135 (2011). It studies the accuracy of approximations of the chemical master equation.
+- title: Stochastic Analysis of Dimerization Systems
+  authors:
+  - Baruch Barzel
+  - Ofer Biham
+  id: https://arxiv.org/abs/0910.3365
+  type: paper
+  location: arXiv:0910.3365, https://doi.org/10.1103/PhysRevE.80.031117
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 80, 031117 (2009). It analyses fluctuations in systems in which molecules form pairs.
+- title: 'On the master equation approach to diffusive grain-surface chemistry: the H, O, CO system'
+  authors:
+  - T. Stantcheva
+  - V. I. Shematovich
+  - E. Herbst
+  id: https://arxiv.org/abs/astro-ph/0306545
+  type: paper
+  location: arXiv:astro-ph/0306545, doi:10.1051/0004-6361:20020838
+  relationship: background
+  author_endorsement: n/a
+  note: Astronomy & Astrophysics (2002). It compares surface abundances from a master equation with those from rate equations
+    by numerical computation.
+- title: 'Stochastic theory of large-scale enzyme-reaction networks: Finite copy number corrections to rate equation
+    models'
+  authors:
+  - Philipp Thomas
+  - Arthur V. Straube
+  - Ramon Grima
+  id: https://arxiv.org/abs/1107.4963
+  type: paper
+  location: arXiv:1107.4963, https://doi.org/10.1063/1.3505552
+  relationship: background
+  author_endorsement: n/a
+  note: The Journal of Chemical Physics 133, 195101 (2010). It treats corrections to the rate equations of enzyme-reaction
+    networks in a small volume.
+- title: A general stochastic matching model on multigraphs
+  authors:
+  - Jocelyn Begeot
+  - Irène Marcovici
+  - Pascal Moyal
+  - Youssef Rahme
+  id: https://arxiv.org/abs/2011.05169
+  type: paper
+  location: arXiv:2011.05169, https://doi.org/10.30757/alea.v18-49
+  relationship: background
+  author_endorsement: n/a
+  note: ALEA 18 (2021), 1325. It studies matching models on graphs with self-loops, in which waiting items do not leave.
+- title: Perfect sampling of stochastic matching models with reneging
+  authors:
+  - Thomas Masanet
+  - Pascal Moyal
+  id: https://arxiv.org/abs/2202.09341
+  type: paper
+  location: arXiv:2202.09341, doi:10.1017/apr.2023.62
+  relationship: background
+  author_endorsement: n/a
+  note: Advances in Applied Probability 56 (2024), 1307-1339. It gives a simulation algorithm for the stationary laws
+    of matching models in which waiting items leave.
+- title: On the Approximation Error of Mean-Field Models
+  authors:
+  - Lei Ying
+  id: https://doi.org/10.1145/2896377.2901463
+  type: paper
+  location: https://doi.org/10.1145/2896377.2901463
+  relationship: background
+  author_endorsement: n/a
+  note: Proceedings of ACM SIGMETRICS 2016, 285-297. It bounds the mean square distance between the stationary law of
+    a system of size M and the equilibrium of one fixed mean-field model by O(1/M). Only the abstract was read.
+- title: 'On the Rate of Convergence of Mean-Field Models: Stein''s Method Meets the Perturbation Theory'
+  authors:
+  - Lei Ying
+  id: https://arxiv.org/abs/1510.00761
+  type: paper
+  location: arXiv:1510.00761
+  relationship: background
+  author_endorsement: n/a
+  note: It proves a rate of convergence of stationary laws of finite systems to one fixed mean-field model. The
+    abstract, the introduction and the main theorem were read.
+- title: Approximation scheme based on effective interactions for stochastic gene regulation
+  authors:
+  - Jun Ohkubo
+  id: https://arxiv.org/abs/1009.3085
+  type: paper
+  location: arXiv:1009.3085, doi:10.1103/PhysRevE.83.041915
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 83, 041915 (2011). It approximates stochastic models of gene switches. Only the abstract was
+    read.
+- title: Evaluation of the multiplane method for efficient simulations of reaction networks
+  authors:
+  - Baruch Barzel
+  - Ofer Biham
+  - Raz Kupferman
+  id: https://arxiv.org/abs/0710.2264
+  type: paper
+  location: arXiv:0710.2264, https://doi.org/10.1103/PhysRevE.76.026703
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review E 76, 026703 (2007). It draws networks of pair reactions as graphs and tests an approximation
+    of the master equation by smaller systems, one for each maximal clique.
+- title: Efficient simulations of gas-grain chemistry in interstellar clouds
+  authors:
+  - Azi Lipshtat
+  - Ofer Biham
+  id: https://arxiv.org/abs/astro-ph/0405609
+  type: paper
+  location: arXiv:astro-ph/0405609, https://doi.org/10.1103/PhysRevLett.93.170601
+  relationship: background
+  author_endorsement: n/a
+  note: Physical Review Letters 93, 170601 (2004). It draws a reaction network as a graph with an edge for each pair
+    of species that react.
+- title: 'A Stein''s Method Approach to the Linear Noise Approximation for Stationary Distributions of Chemical Reaction Networks'
+  authors:
+  - Theodore W. Grunberg
+  - Domitilla Del Vecchio
+  id: https://arxiv.org/abs/2309.07386
+  type: paper
+  location: arXiv:2309.07386
+  relationship: background
+  author_endorsement: n/a
+  note: It proves a rate of convergence of stationary laws of reaction networks, with constants that depend on the
+    propensities.
+- title: 'The Cost of Impatience in Dynamic Matching: Scaling Laws and Operating Regimes'
+  authors:
+  - Angela Kohlenberg
+  - Itai Gurvich
+  id: https://doi.org/10.1287/mnsc.2023.01513
+  type: paper
+  location: https://doi.org/10.1287/mnsc.2023.01513
+  relationship: background
+  author_endorsement: n/a
+  note: Management Science 71 (2025), 3303-3319. For one pair with instant matching it gives the mean
+    number of waiting customers given that customers have to wait, and the probability that they have to
+    wait, up to constant factors that depend only on bounds for the ratios of the rates.
+- title: Multi-component Matching Queues in Heavy Traffic
+  authors:
+  - Bowen Xie
+  id: https://arxiv.org/abs/2207.11604
+  type: paper
+  location: arXiv:2207.11604, https://doi.org/10.1007/s11134-024-09907-0
+  relationship: background
+  author_endorsement: n/a
+  note: Queueing Systems 106 (2024), 285-331. It proves a heavy-traffic limit of the queue lengths when each match
+    takes one item of every class and waiting items leave.
+- title: Diffusion models for double-ended queues with renewal arrival processes
+  authors:
+  - Xin Liu
+  - Qi Gong
+  - Vidyadhar G. Kulkarni
+  id: https://arxiv.org/abs/1401.5146
+  type: paper
+  location: arXiv:1401.5146, https://doi.org/10.1214/13-SSY113
+  relationship: background
+  author_endorsement: n/a
+  note: Stochastic Systems 5 (2015), 1-61. It proves that the stationary laws of queues with two sides and reneging
+    converge to that of the limit diffusion.
+- title: The Relationship between Stochastic and Deterministic Models for Chemical Reactions
+  authors:
+  - Thomas G. Kurtz
+  id: https://doi.org/10.1063/1.1678692
+  type: paper
+  location: https://doi.org/10.1063/1.1678692
+  relationship: background
+  author_endorsement: n/a
+  note: The Journal of Chemical Physics 57 (1972), 2976-2978. It shows that the differential equation model is the
+    infinite volume limit of the Markov chain model. Only the abstract was read.
+- title: Deviant effects in molecular reaction pathways
+  authors:
+  - Michael S. Samoilov
+  - Adam P. Arkin
+  id: https://doi.org/10.1038/nbt1253
+  type: paper
+  location: https://doi.org/10.1038/nbt1253
+  relationship: background
+  author_endorsement: n/a
+  note: Nature Biotechnology 24 (2006), 1235-1240. It describes mechanisms by which rate equations can be largely
+    wrong without small molecule numbers. Only the abstract was read.
+- title: Longest-Queue Policies in Dynamic Matching with Abandonments
+  authors:
+  - Siqi He
+  - Yehua Wei
+  - Jiaming Xu
+  id: https://arxiv.org/abs/2611.01431
+  type: paper
+  location: arXiv:2611.01431
+  relationship: background
+  author_endorsement: n/a
+  note: It bounds matching policies on a compatibility network against a fluid benchmark. Only the abstract was read.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: OneSelfAnnihilationLoopTurnsSquareRootRate
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: OneSelfAnnihilationLoopTurnsSquareRootRate/Verify.lean
+  sanity_file: OneSelfAnnihilationLoopTurnsSquareRootRate/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 8
+  exact_claims: 9
+  total_claims: 9
+  claims_counted_in: OneSelfAnnihilationLoopTurnsSquareRootRate/receipt.json
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: The 9 claims are the entries of fidelity.json, the audit of this package. It grades the two
+    numbered lower bounds in linear_undercount as two claims, so the 9 claims rest on the 8 compared theorems. The
+    companion paper states both bounds as one theorem and counts 8. Generated and checked by AI systems. No human mathematician has yet refereed
+    the proof.
+related_formalizations:
+- title: The rate equation undercounts mean totals on star-loop forests by sqrt(pK/pi) + O(1)
+  id: "The rate equation undercounts mean totals on star-loop forests by sqrt(pK/pi) + O(1) (not published)"
+  relationship: adapts
+  note: A Lean 4 package by the same author on the same stochastic model. The modules Components, Mills, Pointwise, StarGen,
+    Taylor, Profile, StarUpper, StarLower and Forest are adapted from it. Its result on star-loop forests and its bound
+    for one star are star_loop_forest_undercount and one_star_undercount here. The square-root law for stars in star_undercount,
+    star_loop_contrast and loop_changes_undercount_order is the case of one star. The present package does not import
+    it. The identifier is the slug of that package.
+- title: A factor-two flux law and dimensional thresholds for rate-equation error in a growing cell
+  id: "A factor-two flux law and dimensional thresholds for rate-equation error in a growing cell (not published)"
+  relationship: adapts
+  note: A Lean 4 package by the same author on the same stochastic model for every number of species. The modules FiniteChain,
+    Reactions, Existence, Moments, Calculus, Balance, Uniqueness, Steady, Explicit and Resolvent are adapted from it.
+    They give model_well_posed here, and the resolvent equation is used for IsStationary.var_coord_le. For every number of
+    species from three on, that work also gives networks with the pattern F1 for which the lower limit
+    of the undercount over K is at least 1/3. For
+    two species, with self-removal allowed, it states that the worst undercount is o(K). That is not used here. The present
+    package does not import it. The identifier is the slug of that package.
+- title: An all-or-nothing law for rate-equation error in pairwise co-removal networks
+  id: "An all-or-nothing law for rate-equation error in pairwise co-removal networks (not published)"
+  relationship: independent
+  note: An earlier work by the same author on the same stochastic model, with a Lean 4 package. It states that the
+    lower limit of Under_G(K)/K is at least 1/3 for every graph G that contains the pattern F1, which is the case F1 of linear_undercount
+    here. That statement has a written proof there and is not in its Lean package. No module is adapted from it, and the
+    proof here is another one. The identifier is the slug of that work, the same as in its entry under sources.
+status:
+  scope: All 8 compared statements, without external hypotheses.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lean checks the proofs and reports the axioms of the compared statements.
+    prompting_notes: The statements and the proofs were written from the source statement and its written proof.
+  spend_usd: not tracked
+  notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: A stationary law is defined as a probability vector on the states that satisfies the balance equation,
+    flow out equals flow in, at every state. The chain as a process in continuous time is not constructed. Lower limits
+    are taken in the extended real numbers. The source asks for graphs with at least one edge; the Lean statements do
+    not need this. The variance bound is proved with the resolvent equation in place of a coupling, and the small rates
+    on the other edges are replaced by the continuity of E[T] and T_ode in the pair-removal rates.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human mathematician has yet refereed the proof.
+alignment:
+  namespace: OneSelfAnnihilationLoopTurnsSquareRootRate
+  theorems:
+  - name: loop_changes_undercount_order
+    informal: For every star with m >= 2 leaves and no loop, and every K >= 30000, Under_G(K) differs from sqrt(K/pi)
+      by at most 202. If one loop is added to such a star, at any vertex, then for every eps > 0, Under_G(K) >= (1/6728
+      - eps)K for all large K. This lower bound also holds for every connected graph with at least three vertices and
+      at least one loop, and for such a graph Under_G(K) <= K for every K > 0.
+  - name: model_well_posed
+    informal: Every network of d species with synthesis rates k_i > 0 and symmetric pair-removal rates c_ij >= 0 has
+      exactly one stationary law and exactly one positive solution of its rate equations. Under the stationary law all
+      moments of the total copy number are finite, and E[T] <= K.
+  - name: worstUndercount_well_defined
+    informal: For every graph G with at least one vertex and every K > 0, the set of the numbers E[T] - T_ode over all
+      networks with total synthesis rate K and pair-removal rates positive exactly on G is not empty, Under_G(K) is its
+      least upper bound, and Under_G(K) <= K.
+  - name: linear_undercount
+    informal: If G contains F1, F2, F3 or F4, then the lower limit of Under_G(K)/K as K tends to infinity
+      is at least 1/3. If G contains F5, this lower limit is at least 1/6728. For every graph and every K > 0, Under_G(K)
+      <= K.
+  - name: star_loop_contrast
+    informal: For the star with m >= 2 leaves and no loop, Under_G(K) differs from sqrt(K/pi) by at most 202
+      for every K >= 30000. If one loop is added, at any vertex, the lower limit of Under_G(K)/K as K tends to infinity
+      is at least 1/6728, and it is at least 1/3 if the loop is at a leaf.
+  - name: star_undercount
+    informal: For the star with m >= 1 leaves and no loop, Under_G(K) differs from sqrt(K/pi) by at most 202 for every
+      K >= 30000, and Under_G(K)/K tends to 0 as K tends to infinity.
+  - name: sublinear_undercount_graphs
+    informal: Let G be a connected graph such that no c > 0 satisfies Under_G(K)/K >= c for all large K. Then
+      G has at most two vertices, or it is the triangle without loops, or it is a loopless bipartite graph that contains
+      no path on six vertices. This is a necessary condition only.
+  - name: looped_graph_undercount
+    informal: For every connected graph with at least three vertices and at least one loop, the lower limit of Under_G(K)/K
+      as K tends to infinity is at least 1/6728, and Under_G(K) <= K for every K > 0.

@@ -1,0 +1,131 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "de01fcfb3c2c62d9a6f941946cdbd7b42bd94fd99040994de8b5d96ee67d840b",
+    "lake-manifest.json": "e98daf37e6c688ff8039e77182c66ffe772d41ea1b12a76c4958fddf0369041f",
+    "lakefile.toml": "df3972fe19557e98ea51b5539ea5ba754cf53f947f31d93a5e3013d6fdee28ea",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "c45edf8256ad7ec77a90d29eb0d0c3af6594a97f69a6dd0894e7c48c96841149",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "∃ (d : ℕ) (_ : 3 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ∃ (v : Fin d), G.Adj v v), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "∃ (d : ℕ) (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "∃ (m : ℕ) (_ : 1 ≤ m), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∃ (d : ℕ) (_ : 1 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ) (_ : 0 < K), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "650e60ace781311b2616dc3df3f23874a24329961cd0b9adcbb787af82fc9566",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "989940f8f047a24c2f03acfc6df15cc8dc7870d5adee912b110fb65dbc907b09",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "9255ffb626133f4e252a84eac778f21ac12b9f082d5d3defbf21e1826f3bc9ab",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "a66deb39f631a3d29cc6bb8aee8531b2fd1971cf4087fcb3fd980779fcd61634",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "90a260848fa7b5d322efaf10d313de8777074dc4af050ef0c933a510499d1a3b",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "7c6ea13cae38a52dc4ff8162395faaa716769efc86e8711de020a4d6e98fbaf5",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "6c9eeab7d2c87c3d69cc61ed452ff05fba8eea4ebb63db34f746a81f393a71be"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "OneSelfAnnihilationLoopTurnsSquareRootRate"
+}

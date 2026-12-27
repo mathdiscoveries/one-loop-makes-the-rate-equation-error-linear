@@ -1,0 +1,276 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution (Lean 4)",
+  "description": "Molecules of d species are made at constant rates k_i>0 with sum K, diluted at rate 1 and removed in pairs at mass-action rates. E[T] is the stationary mean of the total copy number and T_ode the total of the positive solution of the rate equations. Under_G(K) is the supremum of E[T] - T_ode over all synthesis rates with sum K and all pair-removal rates that are positive exactly on the edges of the graph G, where a loop is a species that reacts with itself. For a loopless star with at least two leaves, Under_G(K) differs from sqrt(K/pi) by at most 202 for K>=30000. With one loop added at any vertex, the lower limit of Under_G(K)/K as K tends to infinity is at least 1/6728. The same holds for every connected graph with a loop and at least three vertices, and Under_G(K)<=K for every K>0. The constants are not claimed to be optimal. Lean proves 8 of 8 compared statements without external hypotheses. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "chemical master equation",
+    "rate equation",
+    "stochastic gene expression",
+    "pair annihilation",
+    "matching queues",
+    "math.PR",
+    "q-bio.MN",
+    "MSC 2020: 60J28",
+    "MSC 2020: 92C42"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25694550",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/one-loop-makes-the-rate-equation-error-linear",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.78.041105",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1063/1.3454685",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1102.3991",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.84.021928",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:cond-mat/0208550",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.66.056103",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2102.02710",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1287/opre.2022.0005",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2005.10728",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s11134-020-09662-y",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1607.01744",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.15532",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s11134-023-09892-w",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0910.2278",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.bpj.2018.04.044",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1101.5861",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.85.061915",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1210.2336",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1106.4891",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1063/1.3625958",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0910.3365",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.80.031117",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:astro-ph/0306545",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1051/0004-6361:20020838",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1107.4963",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1063/1.3505552",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2011.05169",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.30757/alea.v18-49",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2202.09341",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1017/apr.2023.62",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/2896377.2901463",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1510.00761",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1009.3085",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.83.041915",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0710.2264",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.76.026703",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:astro-ph/0405609",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.93.170601",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2309.07386",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2207.11604",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s11134-024-09907-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/mnsc.2023.01513",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1401.5146",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1214/13-SSY113",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1063/1.1678692",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/nbt1253",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2611.01431",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}

@@ -1,0 +1,547 @@
+{
+  "schema_version": 2,
+  "target": "OneSelfAnnihilationLoopTurnsSquareRootRate",
+  "discipline": "math-bio",
+  "sources_sha256": "7488f5f3bf9152d4efa881265e1c76e98d30b346c31a63f87a3ca32d9b217eed",
+  "scope": {
+    "axiom_reports": 610,
+    "specification_definitions": 47,
+    "compared_theorems": 8,
+    "supporting": 602,
+    "note": "Verify.lean has 610 distinct named axiom queries, including the 8 compared theorems and 602 other reports, among them 78 Sanity declarations. The comparator separately checked 47 definition entries and 8 theorem statements. The 30 project definitions in the model surface are graded below. Definitions and helpers need not have standalone axiom queries."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "If one hub species reacts with two or more partners, the worst undercount is\nabout sqrt(K/pi). We prove that letting any one of these species also react with itself makes it proportional to\nK. The same happens in every connected network with a self-reacting species and at least three species.",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "lean_statement_sha256": "650e60ace781311b2616dc3df3f23874a24329961cd0b9adcbb787af82fc9566",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The conditions identify the starting graph as exactly a star. The three conjuncts give the inclusive error bound for m ≥ 2, eventual growth for each loop position and ε > 0, and both bounds for every connected looped graph of size at least three. Each looped star also satisfies the third premise."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": false,
+      "informal_statement": "It has a unique stationary law; E is expectation under it, and T = N_1 + ... + N_d. The rate\nequation has a unique steady state x with all x_i > 0 [...] E[T] <= K.",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed",
+      "lean_statement_sha256": "9255ffb626133f4e252a84eac778f21ac12b9f082d5d3defbf21e1826f3bc9ab",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Stationarity has the normalized balance meaning specified here. Existence and uniqueness hold for both the law and the positive rate-equation solution. Every stationary law has summable natural moments and mean total at most S.K.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.model_well_posed_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": false,
+      "informal_statement": "Always Under_G(K) <= K",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined",
+      "lean_statement_sha256": "6c9eeab7d2c87c3d69cc61ed452ff05fba8eea4ebb63db34f746a81f393a71be",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "For d ≥ 1 and K > 0 the theorem supplies nonemptiness, the least upper bound property and the stated ceiling even for edgeless graphs.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_well_defined_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "If G contains F1, F2, F3 or F4, then liminf_{K -> infinity} Under_G(K)/K >= 1/3. [Theorem context: If G contains F1, F2, F3 or F4, then the lower limit of Under_G(K)/K as K tends to infinity is at least 1/3. If G contains F5, this lower limit is at least 1/6728. For every graph and every K > 0, Under_G(K) <= K.]",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+      "lean_statement_sha256": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The first conjunct accepts any of the four non-induced copies and gives the extended-real lower limit of at least 1/3.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "If G contains F5, then liminf_{K -> infinity} Under_G(K)/K >= 1/6728. In both cases\nUnder_G(K) is of exact order K. [Theorem context: If G contains F1, F2, F3 or F4, then the lower limit of Under_G(K)/K as K tends to infinity is at least 1/3. If G contains F5, this lower limit is at least 1/6728. For every graph and every K > 0, Under_G(K) <= K.]",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+      "lean_statement_sha256": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The second conjunct gives 1/6728 for F5. The last supplies the ceiling for both pattern cases. Any strictly smaller positive constant than the relevant lower bound works eventually.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "Let S be a star with m >= 2 leaves, and let S' be S with one loop added, at any vertex. Then\n| Under_S(K) - sqrt(K/pi) | <= 202 for every K >= 30000, while liminf_{K -> infinity} Under_{S'}(K)/K >= 1/6728,\nand this last bound improves to 1/3 if the loop is at a leaf.",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "lean_statement_sha256": "a66deb39f631a3d29cc6bb8aee8531b2fd1971cf4087fcb3fd980779fcd61634",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The three conjuncts give 202 from K = 30000 inclusive, 1/6728 at every added loop and 1/3 at every noncentral loop, including m = 2.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": false,
+      "informal_statement": "Stars [...] do [have a sublinear undercount], by the first bound of\nTheorem 2 (which holds for m = 1 as well).",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "lean_statement_sha256": "90a260848fa7b5d322efaf10d313de8777074dc4af050ef0c933a510499d1a3b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The bound extends to one leaf and the real ratio converges to zero. The quoted text excludes the separate class-membership remark.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "Let G be a connected finite graph with at least one edge, and suppose Under_G(K)/K does not\nstay bounded away from 0 as K -> infinity. Then G is one of the following: 1. a graph with at most two vertices;\n2. the triangle without loops; 3. a loopless bipartite graph that contains no path on six vertices.",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+      "lean_statement_sha256": "7c6ea13cae38a52dc4ff8162395faaa716769efc86e8711de020a4d6e98fbaf5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The premise excludes every eventual positive lower bound. The three alternatives agree, including exclusion of a non-induced six-vertex path. The implication also holds without the edge premise.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": false,
+      "informal_statement": "In particular every connected graph that has a loop and at least three\nvertices has an undercount of exact order K.",
+      "lean_theorem": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
+      "lean_statement_sha256": "989940f8f047a24c2f03acfc6df15cc8dc7870d5adee912b110fb65dbc907b09",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The theorem gives liminf at least 1/6728 and the ceiling K for every positive K. A loop at some vertex suffices and further loops are allowed.",
+      "nonvacuous_witness": "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_graph_undercount_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow",
+      "kind": "nat_truncating_sub",
+      "justification": "The birth predecessor subtracts a unit vector from natural counts. The guard 0 < n i prevents underflow at i and every other coordinate subtracts zero."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction in the diagonal term follows the cast to real. At zero the factor −1 is multiplied by zero, and at one the factor itself vanishes."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+      "kind": "division_operator",
+      "justification": "Both 1/3 and 1/6728 use positive real denominators before embedding into EReal."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "kind": "division_operator",
+      "justification": "Real.pi is positive and 6728 is nonzero. The threshold concerns the square-root estimate and places no fixed onset on either eventual inequality."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "kind": "junk_value_api",
+      "justification": "The radicand K/π is positive since the star estimate requires K ≥ 30000 and π > 0."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "kind": "nat_truncating_sub",
+      "justification": "Both the absolute difference and 1/6728 − ε are real subtractions. Large ε may give a negative lower bound, and the quantifier also covers arbitrarily small positive ε."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
+      "kind": "division_operator",
+      "justification": "The slope threshold is formed by real division by the positive integer 6728 and then embedded into EReal."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+      "kind": "junk_value_api",
+      "justification": "IsStationary.summable_count, also the first moment in model_well_posed, guarantees convergence for every law admitted by undercounts. The default of a divergent real tsum cannot supply an admissible mean."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "kind": "division_operator",
+      "justification": "The divisors π, 6728 and 3 are strictly positive. The last two quotients are real numbers before coercion to EReal."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "kind": "junk_value_api",
+      "justification": "Only the unlooped star estimate takes a square root. Its lower cutoff of 30000 and positivity of π give a positive argument."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "kind": "division_operator",
+      "justification": "The estimate divides by positive π. In the limit K is eventually positive at real atTop, so the value assigned to division at K = 0 has no effect."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "kind": "junk_value_api",
+      "justification": "At every K in the quantified estimate, K ≥ 30000 gives K/π > 0."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+      "kind": "division_operator",
+      "justification": "For each candidate c the ratio is tested on a tail of the real line that may be intersected with K > 0. Negating the existence of such a c preserves this equivalence."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+      "kind": "division_operator",
+      "justification": "Real division precedes the EReal coercion. K = 0 gives zero, and restricting to the eventual set K > 0 leaves this liminf unchanged."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts",
+      "kind": "nat_truncating_sub",
+      "justification": "Both totals are real. Their signed difference is retained even when the rate-equation total is larger."
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+      "kind": "junk_value_api",
+      "justification": "undercounts_nonempty and bddAbove_undercounts yield isLUB_worstUndercount for d ≥ 1 and K > 0. Pattern and star lower bounds have vertices. The extra d = 0 ceiling at positive K allows the empty-set value zero."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph",
+      "discipline": "math-bio",
+      "canonical_reference": "Bondy and Murty, Graph Theory, Springer, chapter 1 on undirected graphs and loops. The adjacency representation is defined by this work. Reaction graphs (LoopGraph).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A symmetric proposition on pairs of indices in Fin d specifies adjacency. It permits diagonal pairs and carries no edge multiplicities. No vertex or edge is required to exist."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on paths and connectivity. Reaction graphs (LoopGraph.Connected).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Every ordered pair of vertices belongs to the reflexive transitive closure of adjacency. Zero steps are allowed and the universal statement is vacuous on an empty vertex set."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Reaction graphs (LoopGraph.addLoop).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The new relation is the union of the old adjacency with the single pair (v,v). A loop already present at v remains a single loop."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.star",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on stars. Reaction graphs (star).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The vertex set is Fin (m + 1). Adjacency requires exactly one endpoint to be zero. The parameter m may be zero, giving one vertex and no edges."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work using the least upper bound of Rudin, Principles of Mathematical Analysis, McGraw-Hill, chapter 1. Reaction graphs (worstUndercount).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the real sSup of the undercount set at the supplied graph and real K. No nonemptiness or boundedness premise is carried here. Lean gives zero for an empty real set or one unbounded above."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Reaction graphs (undercounts).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A real number belongs exactly when it equals the stationary mean total minus the steady total for a common network of total synthesis K supported exactly on the graph. The definition quantifies over the network and both solutions and places no sign condition on K or the difference."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. The rate equation (odeTotal).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the sum of all entries of an arbitrary real vector indexed by Fin d. The vector carries no sign or equation hypothesis."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+      "discipline": "math-bio",
+      "canonical_reference": "Feller, An Introduction to Probability Theory and Its Applications, volume I, Wiley, chapter IX on expectation. The stochastic model (meanTotal).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real series sums the total copy count times p over all states. The argument p is arbitrary and Lean assigns zero to a nonsummable real series."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.count",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. The stochastic model (count).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The total is the finite sum of all natural copy counts, including the empty sum when d is zero."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.State",
+      "discipline": "math-bio",
+      "canonical_reference": "Anderson and Kurtz, Stochastic Analysis of Biochemical Systems, Springer on molecular counts. Networks (State).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A state assigns an arbitrary natural number to each index in Fin d. There is no upper bound on a coordinate."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady",
+      "discipline": "math-bio",
+      "canonical_reference": "Anderson and Kurtz, Stochastic Analysis of Biochemical Systems, Springer on deterministic mass action. The equations here are defined by this work. The rate equation (IsSteady).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Every coordinate of x must be positive. The equation for i sets kᵢ equal to xᵢ(1 + ∑ⱼ aᵢⱼ xⱼ), with aᵢᵢ = 2cᵢᵢ and aᵢⱼ = cᵢⱼ for j ≠ i."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Networks (Net).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The data consist of a strictly positive real synthesis rate at each index and a symmetric nonnegative real pair-rate array. Diagonal entries are permitted and the whole array may vanish."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary",
+      "discipline": "math-bio",
+      "canonical_reference": "Norris, Markov Chains, Cambridge University Press, chapters 2 and 3 on invariant distributions and generator balance. The stochastic model (IsStationary).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real state weights are nonnegative and have sum one in the sense of HasSum. At every state the exit rate times its weight equals the inflow."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow",
+      "discipline": "math-bio",
+      "canonical_reference": "Norris, Markov Chains, Cambridge University Press, chapters 2 and 3 on incoming terms of the forward equations. The stochastic model (Net.inflow).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For any real weights p, the birth term uses n − eᵢ when nᵢ > 0 and zero otherwise. Dilution uses the weight at n + eᵢ with factor nᵢ + 1. Loop and distinct-pair terms use the weights two molecules above n with factors cᵢᵢ(nᵢ + 2)(nᵢ + 1) and cᵢⱼ(nᵢ + 1)(nⱼ + 1) for i < j."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.e",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work using the coordinate convention of Axler, Linear Algebra Done Right, Springer, chapter 2 on the standard basis. The stochastic model (e).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The state has value one at the supplied index and zero at every other index."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate",
+      "discipline": "math-bio",
+      "canonical_reference": "Norris, Markov Chains, Cambridge University Press, chapters 2 and 3 on exit rates. The stochastic model (Net.exitRate).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The rate is the sum of the synthesis rates and the real copy counts, plus the pair event rate at the state."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate",
+      "discipline": "math-bio",
+      "canonical_reference": "Gillespie, Exact stochastic simulation of coupled chemical reactions, The Journal of Physical Chemistry 81 (1977), 2340–2361 on reaction propensities. The coefficient convention is defined by this work. The stochastic model (Net.pairRate).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The diagonal sum uses cᵢᵢ nᵢ(nᵢ − 1) with real subtraction. The second sum takes cᵢⱼ nᵢ nⱼ once for each i < j. A diagonal term vanishes at counts zero and one."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.SupportedOn",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Reaction graphs (Net.SupportedOn).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every ordered pair, including a diagonal pair, strict positivity of the coefficient is equivalent to adjacency. Nonnegativity of the network coefficients forces zero on nonedges."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Networks (Net.K).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum runs over all synthesis rates of the network. With no indices the sum is zero."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. The five patterns (patternF5).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The edges 0–1 and 1–2 on three vertices are accompanied by a loop at their common vertex 1."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Reaction graphs (LoopGraph.ofEdges).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A pair is adjacent if the list contains it in either orientation. A repeated entry has no additional effect and a diagonal entry creates a loop."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. Reaction graphs (undercountSlope).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real quotient of the worst undercount by K is embedded in EReal before the lower limit at real atTop. Division gives zero at K = 0, which lies outside all sufficiently large tails."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. The five patterns (patternF4).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The four edges are 0–1, 1–2, 2–0 and 2–3. Vertex 3 is pendant at vertex 2."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on cycles. The numbering is defined by this work. The five patterns (patternF3).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The five edges join consecutive vertices of 0–1–2–3–4 and close the cycle with 4–0."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on paths. The numbering is defined by this work. The five patterns (patternF2).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The six vertices form the path 0–1–2–3–4–5 with exactly its five consecutive edges."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work. The five patterns (patternF1).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "On vertices 0, 1 and 2 the listed edges are 0–1 and 1–2 with a loop at the endpoint 2."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ContainsCopy",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on isomorphism and subgraphs. Reaction graphs (LoopGraph.ContainsCopy).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "An injective map from the vertices of H to those of G must preserve every adjacency of H, including loops. It need not preserve nonadjacency."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsBipartite",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on bipartite graphs. Reaction graphs (LoopGraph.IsBipartite).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "There must be a Boolean assignment with different values at the ends of each edge. There is no requirement that both values occur."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsLoopless",
+      "discipline": "math-bio",
+      "canonical_reference": "Bondy and Murty, Graph Theory, Springer, chapter 1 on loops. Reaction graphs (LoopGraph.IsLoopless).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every vertex i the proposition that i is adjacent to itself is false."
+    },
+    {
+      "decl": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsTriangle",
+      "discipline": "math-bio",
+      "canonical_reference": "Diestel, Graph Theory, Springer, chapter 1 on cycles of length three. Reaction graphs (LoopGraph.IsTriangle).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "There are exactly three vertices and adjacency holds precisely between unequal vertices."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

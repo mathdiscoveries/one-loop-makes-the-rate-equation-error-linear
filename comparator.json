@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

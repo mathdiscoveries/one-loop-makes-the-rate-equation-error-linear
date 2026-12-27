@@ -1,0 +1,1140 @@
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.g_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.m_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.bj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cb' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.centre_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff_pos_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.flux_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.gen_two_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.inj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.injEq' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.sizeOf_spec' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.ode_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.one.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.one_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.out.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.out_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.outs.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.outs_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.pr_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.rate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.sgn.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.sum_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.sum_rate_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.two.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.two_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.two_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Ex.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Ex_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Ex_div_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Ex_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Ex_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.abs_mul_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.slope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Good.slope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.GrowsAt.exists_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.GrowsAt.le_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.GrowsAt.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsProfile.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsProfile.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsProfile.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsProfile.isTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_activity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_coord_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_count_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_exc_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_exc_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_le_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_mul_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_pr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_pres_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.Ex_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.a_mul_Ex_pr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.a_mul_Ex_pr_le_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.abs_cov_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.balance_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.box_le_Ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.hasSum_Ex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.hasSum_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.level_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.level_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanFlux_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanTotal_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanTotal_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanTotal_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanTotal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.meanTotal_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.nonneg_of_gen_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.nonpos_of_le_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.pair_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.pair_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.resolvent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.sum_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.summable_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.summable_pairRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.summable_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.summable_tame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.two_mul_Ex_pr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.two_mul_meanFlux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.var_coord_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.var_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.var_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.le_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.odeTotal_eq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.total_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.abs_mul_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.exists_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.inv_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.max_sub_max_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.omega_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.omega_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.omega_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.prod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.slope_add_val_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.slope_add_val_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.slope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.slope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.val.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.IsTest.val_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected.exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsStarLoopForest.exists_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.adj_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.adj_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.adj_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.adj_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.balancedNet.congr_simp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.card_O' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.card_Z' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.centre_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.ctr_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.disj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.exists_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.isStarAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.leaf_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.mk.inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.mk.injEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.undercount_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop.eq_1' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.component_eq_of_mem' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub_eq_of_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.loopCount.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_of_adj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_self' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.inj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.injEq' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.sizeOf_spec' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges.eq_1' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.starCount.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.gen_lead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.mean_centre_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.mean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.ne_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.steady_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.steady_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.sum_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.undercount_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.SupportedOn.eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.a.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.a_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.a_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.abs_rate_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.activity.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.activity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.activity_tame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.c_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.c_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.continuous_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.count_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.cutRate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.cutRate.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.cutRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.cutRate_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.cut_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.eq_zero_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exists_resolvent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_add_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_count_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_count_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_eq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_mono_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_pr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_sq_activity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_three_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.gen_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.hasSum_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.hasSum_target_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inRate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inRate.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inRate.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inRate.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inRate_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.k_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.minimum_principle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.ofCoeff.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.ofCoeff_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.ofCoeff_c_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate_tame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.potential.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate_ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.rate_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.resolvent_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.source_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.sum_removal_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.tendsto_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.toReal_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Net.two_mul_pairRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.a_le_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ab' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_pos_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.dep' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ia' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ib' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.inj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.invol' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.le_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.le_sgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.inj' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.injEq' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.sizeOf_spec' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.rate.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.rate_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.row_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.row_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.sgn_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.sgn_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.sum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test_neg' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.contains_self' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.every_net_has_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_nonvacuous' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_parts_nonvacuous' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test_neg' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loop_changes_undercount_order_part_nonvacuous' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_graph_undercount_nonvacuous' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_star_connected' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.model_well_posed_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_one_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg_loop' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.state_test' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.state_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_edge_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_well_defined_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.comp_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.div_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.ite_prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tame.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.freeNet.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.freeNet_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.freeNet_isSteady' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.hasSum_exp_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.hasSum_state_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet_isSteady' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges.eq_1' does not depend on any axioms
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges_not_adj' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet_isSteady' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.poisson.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.poisson_isStationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.triangle.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.undercountSlope_noEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.undercounts_noEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.worstUndercount_noEdges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.abs_millsF_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.abs_star_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.add_sub_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.bddAbove_undercounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.box.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.c0_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.c0_mul_mills_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.c0_mul_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_F1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_F4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_F5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_of_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.contains_of_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.continuous_mills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.continuous_millsWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count_sub_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.count_target_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.e.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.e_apply' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.e_of_ne' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.e_self' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exc_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exc_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_finite_stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_isStationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_isSteady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_not_mem_of_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_odd_closedWalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_profile_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exists_profile_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.exp_sub_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_hyperbola' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_mills_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_mills_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_one_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_one_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.good_rational_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.graphs_of_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.growsAt_of_le_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_F1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_F3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_F4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_F5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_of_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_star_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.grows_star_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasDerivAt_hyperbola' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasDerivAt_mills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasDerivAt_millsWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasDerivAt_mills_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasDerivAt_one_sub_mills' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.hasSum_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.ind.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.ind_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.ind_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.ind_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.integrableOn_pow_millsWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.isLUB_worstUndercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.jump.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.jump.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.jump.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.jump.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_of_sq_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_sub_of_le_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_worstUndercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.le_worstUndercount_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.lead.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.leadJump.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.lead_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.lead_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.level.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.linear_piece_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.lipschitz_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.meanFlux.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mean_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mean_loop_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsF.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsF_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsFr.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsFr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsFr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsFr_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsMoment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsWt.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsWt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.millsWt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mills_zero_mul_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mul_le_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mul_mills_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mul_one_sub_mul_mills_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.mul_pred_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.nat_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.odeFlux.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.odeFlux_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.one_star_undercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.one_sub_mul_mills_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pair_undercount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pr.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pr_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pr_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pr_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pres.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pres_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.pres_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.rxSize.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.rxSize.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.rxSize.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.shortest_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sig_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sig_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sig_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.source.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.source.eq_2' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.source.eq_3' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.source.eq_4' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_component' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_isComponent' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_isStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_forest_undercount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_one_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sub_add_e' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sub_e_comm' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sub_le_mills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sub_le_of_slope_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sub_mul_log_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sum_leadJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sum_mul_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.sum_sum_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tail_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tail_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target.eq_1' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target.eq_2' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target.eq_3' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target.eq_4' depends on axioms: [propext]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.target_inr_le' depends on axioms: [propext, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.taylor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_inRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_meanTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_odeTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_pow_millsWt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.tendsto_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.toReal.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.two_mul_odeFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.two_mul_sum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_star_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

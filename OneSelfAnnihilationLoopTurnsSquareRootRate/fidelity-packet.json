@@ -1,0 +1,565 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "nonneg",
+              "type": "∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), 0 ≤ p n"
+            },
+            {
+              "binder": "explicit",
+              "name": "sum_one",
+              "type": "HasSum p 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "balance",
+              "type": "∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), S.exitRate n * p n = S.inflow p n"
+            }
+          ],
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.mk",
+          "type": "∀ {d : ℕ} {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d}\n  {p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ},\n  (∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), 0 ≤ p n) →\n    HasSum p 1 →\n      (∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), S.exitRate n * p n = S.inflow p n) →\n        OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "nonneg",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.nonneg",
+          "type": "∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), 0 ≤ p n"
+        },
+        {
+          "binder": "explicit",
+          "name": "sum_one",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.sum_one",
+          "type": "HasSum p 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "balance",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.balance",
+          "type": "∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), S.exitRate n * p n = S.inflow p n"
+        }
+      ],
+      "kind": "structure",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary",
+      "type": "{d : ℕ} →\n  OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → (OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "∀ (i : Fin d), 0 < x i"
+            },
+            {
+              "binder": "explicit",
+              "name": "eq",
+              "type": "∀ (i : Fin d), S.k i = x i * (1 + ∑ j : Fin d, (if i = j then 2 else 1) * S.c i j * x j)"
+            }
+          ],
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.mk",
+          "type": "∀ {d : ℕ} {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {x : Fin d → ℝ},\n  (∀ (i : Fin d), 0 < x i) →\n    (∀ (i : Fin d), S.k i = x i * (1 + ∑ j : Fin d, (if i = j then 2 else 1) * S.c i j * x j)) →\n      OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.pos",
+          "type": "∀ (i : Fin d), 0 < x i"
+        },
+        {
+          "binder": "explicit",
+          "name": "eq",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.eq",
+          "type": "∀ (i : Fin d), S.k i = x i * (1 + ∑ j : Fin d, (if i = j then 2 else 1) * S.c i j * x j)"
+        }
+      ],
+      "kind": "structure",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → (Fin d → ℝ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "Adj",
+              "type": "Fin d → Fin d → Prop"
+            },
+            {
+              "binder": "explicit",
+              "name": "symm",
+              "type": "∀ (i j : Fin d), Adj i j → Adj j i"
+            }
+          ],
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk",
+          "type": "{d : ℕ} →\n  (Adj : Fin d → Fin d → Prop) →\n    (∀ (i j : Fin d), Adj i j → Adj j i) → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "Adj",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Adj",
+          "type": "Fin d → Fin d → Prop"
+        },
+        {
+          "binder": "explicit",
+          "name": "symm",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm",
+          "type": "∀ (i j : Fin d), Adj i j → Adj j i"
+        }
+      ],
+      "kind": "structure",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → Prop",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) =>\n  ∀ (i j : Fin d), Relation.ReflTransGen G.Adj i j"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ContainsCopy",
+      "type": "{d h : ℕ} →\n  OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph h → Prop",
+      "value": "fun {d h : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d)\n    (H : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph h) =>\n  ∃ (f : Fin h → Fin d), Function.Injective f ∧ ∀ (i j : Fin h), H.Adj i j → G.Adj (f i) (f j)"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsBipartite",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → Prop",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) =>\n  ∃ (side : Fin d → Bool), ∀ (i j : Fin d), G.Adj i j → side i ≠ side j"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsLoopless",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → Prop",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) => ∀ (i : Fin d), ¬G.Adj i i"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsTriangle",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → Prop",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) => d = 3 ∧ ∀ (i j : Fin d), G.Adj i j ↔ i ≠ j"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop.eq_1",
+          "statement": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (v : Fin d), G.addLoop v = { Adj := fun (i j : Fin d) => G.Adj i j ∨ i = v ∧ j = v, symm := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop",
+      "type": "{d : ℕ} →\n  OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d →\n    Fin d → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (v : Fin d) =>\n  { Adj := fun (i j : Fin d) => G.Adj i j ∨ i = v ∧ j = v, symm := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges.eq_1",
+          "statement": "∀ {d : ℕ} (E : List (Fin d × Fin d)), OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges E = { Adj := fun (i j : Fin d) => (i, j) ∈ E ∨ (j, i) ∈ E, symm := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges",
+      "type": "{d : ℕ} → List (Fin d × Fin d) → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d",
+      "value": "fun {d : ℕ} (E : List (Fin d × Fin d)) => { Adj := fun (i j : Fin d) => (i, j) ∈ E ∨ (j, i) ∈ E, symm := ⋯ }"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "k",
+              "type": "Fin d → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "c",
+              "type": "Fin d → Fin d → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "k_pos",
+              "type": "∀ (i : Fin d), 0 < k i"
+            },
+            {
+              "binder": "explicit",
+              "name": "c_nonneg",
+              "type": "∀ (i j : Fin d), 0 ≤ c i j"
+            },
+            {
+              "binder": "explicit",
+              "name": "c_symm",
+              "type": "∀ (i j : Fin d), c i j = c j i"
+            }
+          ],
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk",
+          "type": "{d : ℕ} →\n  (k : Fin d → ℝ) →\n    (c : Fin d → Fin d → ℝ) →\n      (∀ (i : Fin d), 0 < k i) →\n        (∀ (i j : Fin d), 0 ≤ c i j) →\n          (∀ (i j : Fin d), c i j = c j i) → OneSelfAnnihilationLoopTurnsSquareRootRate.Net d"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "k",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.k",
+          "type": "Fin d → ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "c",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.c",
+          "type": "Fin d → Fin d → ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "k_pos",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.k_pos",
+          "type": "∀ (i : Fin d), 0 < k i"
+        },
+        {
+          "binder": "explicit",
+          "name": "c_nonneg",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.c_nonneg",
+          "type": "∀ (i j : Fin d), 0 ≤ c i j"
+        },
+        {
+          "binder": "explicit",
+          "name": "c_symm",
+          "projection": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.c_symm",
+          "type": "∀ (i j : Fin d), c i j = c j i"
+        }
+      ],
+      "kind": "structure",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → ℝ",
+      "value": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d) => ∑ i : Fin d, S.k i"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.SupportedOn",
+      "type": "{d : ℕ} →\n  OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → Prop",
+      "value": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) =>\n  ∀ (i j : Fin d), 0 < S.c i j ↔ G.Adj i j"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ",
+      "value": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d, (S.k i + ↑(n i)) + S.pairRate n",
+      "value_typed": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d, (S.k i + (↑(n i) : ℝ)) + S.pairRate n"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow.eq_1",
+          "statement": "∀ {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d) (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d), S.inflow p n = ∑ i : Fin d, ((if 0 < n i then S.k i * p (n - OneSelfAnnihilationLoopTurnsSquareRootRate.e i) else 0) + ((↑(n i) : ℝ) + 1) * p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i) + S.c i i * ((↑(n i) : ℝ) + 2) * ((↑(n i) : ℝ) + 1) * p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e i)) + ∑ i : Fin d, ∑ j : Fin d, if i < j then S.c i j * ((↑(n i) : ℝ) + 1) * ((↑(n j) : ℝ) + 1) * p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e j) else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow",
+      "type": "{d : ℕ} →\n  OneSelfAnnihilationLoopTurnsSquareRootRate.Net d →\n    (OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) → OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ",
+      "value": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d,\n      ((if 0 < n i then S.k i * p (n - OneSelfAnnihilationLoopTurnsSquareRootRate.e i) else 0) +\n          (↑(n i) + 1) * p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i) +\n        S.c i i * (↑(n i) + 2) * (↑(n i) + 1) *\n          p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e i)) +\n    ∑ i : Fin d,\n      ∑ j : Fin d,\n        if i < j then\n          S.c i j * (↑(n i) + 1) * (↑(n j) + 1) *\n            p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e j)\n        else 0",
+      "value_typed": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d,\n      ((if 0 < n i then S.k i * p (n - OneSelfAnnihilationLoopTurnsSquareRootRate.e i) else 0) +\n          ((↑(n i) : ℝ) + 1) * p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i) +\n        S.c i i * ((↑(n i) : ℝ) + 2) * ((↑(n i) : ℝ) + 1) *\n          p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e i)) +\n    ∑ i : Fin d,\n      ∑ j : Fin d,\n        if i < j then\n          S.c i j * ((↑(n i) : ℝ) + 1) * ((↑(n j) : ℝ) + 1) *\n            p (n + OneSelfAnnihilationLoopTurnsSquareRootRate.e i + OneSelfAnnihilationLoopTurnsSquareRootRate.e j)\n        else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.Net d → OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ",
+      "value": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d, S.c i i * ↑(n i) * (↑(n i) - 1) +\n    ∑ i : Fin d, ∑ j : Fin d, if i < j then S.c i j * ↑(n i) * ↑(n j) else 0",
+      "value_typed": "fun {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)\n    (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) =>\n  ∑ i : Fin d, S.c i i * (↑(n i) : ℝ) * ((↑(n i) : ℝ) - 1) +\n    ∑ i : Fin d, ∑ j : Fin d, if i < j then S.c i j * (↑(n i) : ℝ) * (↑(n j) : ℝ) else 0"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.State",
+      "type": "ℕ → Type",
+      "value": "fun (d : ℕ) => Fin d → ℕ"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.count",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℕ",
+      "value": "fun {d : ℕ} (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) => ∑ i : Fin d, n i"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.e",
+      "type": "{d : ℕ} → Fin d → OneSelfAnnihilationLoopTurnsSquareRootRate.State d",
+      "value": "fun {d : ℕ} (i : Fin d) => Pi.single i 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+      "type": "{d : ℕ} → (OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) =>\n  ∑' (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),\n    ↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) * p n",
+      "value_typed": "fun {d : ℕ} (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) =>\n  ∑' (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),\n    (↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) : ℝ) * p n"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal",
+      "type": "{d : ℕ} → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (x : Fin d → ℝ) => ∑ i : Fin d, x i"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1.eq_1",
+          "statement": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1 = OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 2)]"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1",
+      "type": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph 3",
+      "value": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 2)]"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2.eq_1",
+          "statement": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2 = OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5)]"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
+      "type": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph 6",
+      "value": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5)]"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3.eq_1",
+          "statement": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3 = OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)]"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3",
+      "type": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph 5",
+      "value": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)]"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4.eq_1",
+          "statement": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4 = OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 0), (2, 3)]"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4",
+      "type": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph 4",
+      "value": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (2, 0), (2, 3)]"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5",
+      "type": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph 3",
+      "value": "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges [(0, 1), (1, 2), (1, 1)]"
+    },
+    {
+      "equations": [
+        {
+          "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.star.eq_1",
+          "statement": "∀ (m : ℕ), OneSelfAnnihilationLoopTurnsSquareRootRate.star m = { Adj := fun (i j : Fin (m + 1)) => i = 0 ∧ j ≠ 0 ∨ j = 0 ∧ i ≠ 0, symm := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.star",
+      "type": "(m : ℕ) → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph (m + 1)",
+      "value": "fun (m : ℕ) => { Adj := fun (i j : Fin (m + 1)) => i = 0 ∧ j ≠ 0 ∨ j = 0 ∧ i ≠ 0, symm := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → EReal",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) =>\n  Filter.liminf (fun (K : ℝ) => ↑(OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K)) Filter.atTop",
+      "value_typed": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) =>\n  Filter.liminf (fun (K : ℝ) => (↑(OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K) : EReal))\n    Filter.atTop"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → ℝ → Set ℝ",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ) =>\n  {u : ℝ |\n    ∃ (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d) (p :\n      OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ) (x : Fin d → ℝ),\n      S.K = K ∧\n        S.SupportedOn G ∧\n          OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p ∧\n            OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x ∧\n              u =\n                OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p -\n                  OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal x}"
+    },
+    {
+      "kind": "def",
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+      "type": "{d : ℕ} → OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d → ℝ → ℝ",
+      "value": "fun {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ) =>\n  sSup (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
+      "statement": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5 → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "statement_sha256": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
+      "statement_typed": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4 → (↑(1 / 3) : EReal) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5 → (↑(1 / 6728) : EReal) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
+      "statement": "(∀ (m : ℕ), 2 ≤ m → ∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (m : ℕ), 2 ≤ m → ∀ (v : Fin (m + 1)) (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v) K) ∧ ∀ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), 3 ≤ d → G.Connected → (∃ (v : Fin d), G.Adj v v) → (∀ (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "statement_sha256": "650e60ace781311b2616dc3df3f23874a24329961cd0b9adcbb787af82fc9566"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
+      "statement": "∀ {d : ℕ}, 3 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (∃ (v : Fin d), G.Adj v v) → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "statement_sha256": "989940f8f047a24c2f03acfc6df15cc8dc7870d5adee912b110fb65dbc907b09",
+      "statement_typed": "∀ {d : ℕ}, 3 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (∃ (v : Fin d), G.Adj v v) → (↑(1 / 6728) : EReal) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed",
+      "statement": "∀ {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), (∃! p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p) ∧ (∃! x : Fin d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x) ∧ ∀ (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ), OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p → (∀ (m : ℕ), Summable fun (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) => ↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) ^ m * p n) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p ≤ S.K",
+      "statement_sha256": "9255ffb626133f4e252a84eac778f21ac12b9f082d5d3defbf21e1826f3bc9ab",
+      "statement_typed": "∀ {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), (∃! p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p) ∧ (∃! x : Fin d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x) ∧ ∀ (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ), OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p → (∀ (m : ℕ), Summable fun (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) => (↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) : ℝ) ^ m * p n) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p ≤ S.K"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
+      "statement": "∀ (m : ℕ), 2 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (v : Fin (m + 1)), ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)) ∧ ∀ (v : Fin (m + 1)), v ≠ 0 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)",
+      "statement_sha256": "a66deb39f631a3d29cc6bb8aee8531b2fd1971cf4087fcb3fd980779fcd61634",
+      "statement_typed": "∀ (m : ℕ), 2 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (v : Fin (m + 1)), (↑(1 / 6728) : EReal) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)) ∧ ∀ (v : Fin (m + 1)), v ≠ 0 → (↑(1 / 3) : EReal) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
+      "statement": "∀ (m : ℕ), 1 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ Filter.Tendsto (fun (K : ℝ) => OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K / K) Filter.atTop (nhds 0)",
+      "statement_sha256": "90a260848fa7b5d322efaf10d313de8777074dc4af050ef0c933a510499d1a3b"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
+      "statement": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K) → d ≤ 2 ∨ G.IsTriangle ∨ G.IsLoopless ∧ G.IsBipartite ∧ ¬G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
+      "statement_sha256": "7c6ea13cae38a52dc4ff8162395faaa716769efc86e8711de020a4d6e98fbaf5"
+    },
+    {
+      "name": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined",
+      "statement": "∀ {d : ℕ}, 1 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ), 0 < K → (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K).Nonempty ∧ IsLUB (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K) (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "statement_sha256": "6c9eeab7d2c87c3d69cc61ed452ff05fba8eea4ebb63db34f746a81f393a71be"
+    }
+  ]
+}
