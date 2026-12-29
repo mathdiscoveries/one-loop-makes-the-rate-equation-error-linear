@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "BARRIERS.md",
@@ -28,15 +28,15 @@
     },
     {
       "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/fidelity.json",
-      "source_sha256": "97c79666827bec9f65aac95797c6fe9e31835f6217033595a8ad364833de6200",
-      "source_lines": 568,
-      "reader_sha256": "13b37d7d310e79a1498d1adea02f7ac3bb9f6b5c381bc7ad9658aa1f55947a3c",
-      "reader_lines": 547,
+      "source_sha256": "f812ad3724fb3d520265669105490f40a48e746222878b212087214011eee093",
+      "source_lines": 494,
+      "reader_sha256": "b8c0058af163b56b0969ec85f13159c9798653201601b7b295a11201dc6f6114",
+      "reader_lines": 476,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/receipt.json",
-      "source_sha256": "1a925ff93b0b40a985a72183adca9e27a9b579c74502be4ccba19be05be793cf",
+      "source_sha256": "b2af874644d6bc1846efac2598f0376bfee28def2de0d6a934e8cc9602397a58",
       "source_lines": 5173,
       "reader_sha256": "32b9bef211d48df677333398be7da5cf635bdbdb50751f50a24029a586a8ab50",
       "reader_lines": 4689,
@@ -46,7 +46,7 @@
       "path": "README.md",
       "source_sha256": "9ecf0e1184eb34967e192478f0112f5688e9a48100543725befbb25ea304f6d8",
       "source_lines": 284,
-      "reader_sha256": "ca87f9620b589da2277deaae7ca76d253f8e0f69b96f9a38408db39dc0223a12",
+      "reader_sha256": "4e762c687948bc01f2e612ddd67ebec0fd8ca1aadcbfb5ffac3be5db78e40e68",
       "reader_lines": 286,
       "summary": "reader prose normalized; reader checksum note added"
     },
@@ -59,6 +59,14 @@
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
+      "path": "sources/lean-proof.md",
+      "source_sha256": "eff42d60b4be590805852976fc0d38b005bd1dc8f9ed4843f304dc1f1b55b199",
+      "source_lines": 186,
+      "reader_sha256": "ea466c9dbe262238ae3bfbd654a496b69fb79ea27ef0b23e4a75b99b4c1455c2",
+      "reader_lines": 188,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "sources/litsearch.md",
       "source_sha256": "30817d18e1ee30c7083db79cb4baf94deb33c0d5369bf0b0f5076bf73813932c",
       "source_lines": 136,
@@ -68,10 +76,10 @@
     },
     {
       "path": "sources/proof.md",
-      "source_sha256": "d97b5e432b72127119a3353cac2468d1dfb6ba64b20c047e39d149ac28508bbb",
-      "source_lines": 397,
-      "reader_sha256": "0955139386b2fe5073130295d2c293a42af8d0dd323af156b8564d4ea1c7c0d7",
-      "reader_lines": 399,
+      "source_sha256": "8afd07bee3987f2f08ae6fb0e4e1790ef0ca598faf70f97272b23839bb9eb380",
+      "source_lines": 401,
+      "reader_sha256": "2a087ec92f5500a32c5ddba2f832ba3858e03d831c2a44dafab502216dcb0d36",
+      "reader_lines": 403,
       "summary": "standalone reader metadata export"
     }
   ]

@@ -1,5 +1,7 @@
 # The Lean proof and the written proof
 
+> This package omits the external script described here.
+
 The statements are those of `target.md`. This file goes through `proof.md` from start to end and names, for
 each lemma or separate argument in the proofs of the theorems, the theorem of the library that proves it or that
 takes its place. Remarks 2 and 4 of Section 5 are not steps of these proofs. They contain calculations that are
@@ -109,9 +111,9 @@ No theorem of the library depends on Remarks 2, 3 or 4.
 | Remark of `proof.md` | Status | Theorems |
 |---|---|---|
 | Remark 1, the patterns are needed only as subgraphs | proved | `le_worstUndercount_of_support` (`Perturb.lean`) |
-| Remark 2, the two limits of the rate of removals along the inner edge in the rate equation, first $H\to\infty$ at fixed $K$ and $s$, then $s\to0$ | written only | No theorem states these iterated limits. Section 2 of `proof.md` lets $H\to\infty$ and $s\to0$ together. Lean has no rate $s$ and one finite coefficient $H=(1+K^2)^3K$ (points 3 and 4). A step inside the proof of `Pattern.lower` is $H\,x_{i_t}x_{i_{\sigma(t)}}\ge k-1$, a lower bound for this $H$ and not a limit. |
+| Remark 2, $F_{ode}/K\to 1/(2(3+2\eta))$ as $H\to\infty$ and $s\to0$ together at fixed $K$ in Section 2 | written only | No theorem states this joint limit. Lean has no rate $s$ and uses the finite coefficient $H=(1+K^2)^3K$ of point 4. For this construction the proof of `Pattern.lower` gives $H\,x_{i_t}x_{i_{\sigma(t)}}\ge k-1$ for each $t$. Summing over $t$ counts each inner-edge event twice, once per molecule removed, including for the loop where $c_{ii}=H/2$. |
 | Remark 2, the mean rate of these removals in the chain is at most $2Q_1$ | written only | The bound is Step 4 of Section 2. `IsStationary.a_mul_Ex_pr_le_prob` and `IsStationary.Ex_pres_le` are its two parts, and the proof of `Pattern.lower` combines them. No theorem states the bound separately. |
-| Remark 3, the proof does not depend on a computation | no mathematical claim | |
+| Remark 3, the examples computed by the external script | no mathematical claim | The program is outside this package. No proof uses its output. |
 | Remark 4, $m_j$ has order at most $\sqrt K$ in F5 | written only | Related theorems are `IsStationary.a_mul_Ex_pr_le_prob` for the loop, `IsStationary.var_coord_le` for the variance of $N_j$ and `Centre.flux_lower` for the lower bound on $q$. The bound on $m_j$ is not stated in Lean. |
 | Remark 4, for large $K$ the rate equation overstates the flux of the reaction of $0$ with $b$ by an amount of order $K$ | written only | Related theorems are `Centre.rows` for the balances, `Centre.flux_lower` and `Centre.ode_upper`. `Centre.linear` and `linear_undercount` bound the undercount of the total. They do not compare the two fluxes of this reaction. |
 
@@ -141,7 +143,7 @@ No theorem of the library depends on Remarks 2, 3 or 4.
 |---|---|---|
 | the function $f$ in the four cases, its continuity and its derivative | replaced | `exists_profile_small` for $0<\xi\le\sigma$ (Cases 1 to 3) and `exists_profile_large` for $\xi\ge\sigma$ (Case 4), both in `Profile.lean`. They say that a continuous function with a right derivative at every point exists for which Lemma A.4 and the side conditions hold. Their proofs use the branches of `proof.md`. The Mills branch is `millsF`. |
 | Lemma A.4 | replaced | The field `main` of `IsProfile.good`, in scaled form: $f'(s)+a-\xi-f(s)(s-\xi+ab/\xi)\le\beta$ for all $a,b\ge0$ with $a-b=s$, where $\beta=C_0$ in Cases 1 to 3 and $\beta=1/\xi$ in Case 4. The maximum of the left side over $a,b$ is the left side of Lemma A.4. The branches are `good_mills_left`, `good_mills_right`, `good_rational_left`, `good_hyperbola`, `good_linear`, `good_one_middle` and `good_one_large`. |
-| Lemma A.4, the linear piece of Case 3 | replaced | `linear_piece_ends` and `good_linear`: a polynomial inequality at the two ends of a range of $\xi$ that contains $[b,4b]$. The numerical bounds of `proof.md` for this piece are not used. |
+| Lemma A.4, the linear piece of Case 3 | replaced | `linear_piece_ends` proves a polynomial inequality at $\xi=0.6266$ and $\xi=2.5067$ for $0\le s\le5/3$ and $q\ge0$. At the lower endpoint it splits the interval at $s=0.8351$ and includes equality in both cases. `good_linear` uses the affine dependence on $\xi$ to cover $[b,4b]$. This avoids the rounded estimate at $4b$ and the calculation of the root of $fs=b$. |
 | in Case 4, $k/x\le C_0\sqrt k$ | replaced | a step inside the proof of `Net.IsStarAt.upper`, in the form $1/\xi\le C_0$ |
 | Lemma A.5 | replaced | The fields `slope_le` and `abs_mul_slope` of `IsProfile.good` are $f'\le Wf^2$ and $\lvert s\rvert f'\le1$, with $W=\sigma$ in Cases 1 to 3 and $W=1/\xi$ in Case 4. `IsProfile.isTest` scales them to $\varphi'\le\omega\varphi^2$ and $\lvert D\rvert\varphi'\le1$ with $\omega=W/\sqrt k$. The bound on $\omega x$ is $6.3$ in place of $2\pi$. |
 
