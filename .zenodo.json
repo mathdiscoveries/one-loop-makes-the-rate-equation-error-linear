@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution (Lean 4)",
+  "title": "One loop makes the rate-equation error linear",
   "description": "Molecules of d species are made at constant rates k_i>0 with sum K, diluted at rate 1 and removed in pairs at mass-action rates. E[T] is the stationary mean of the total copy number and T_ode the total of the positive solution of the rate equations. Under_G(K) is the supremum of E[T] - T_ode over all synthesis rates with sum K and all pair-removal rates that are positive exactly on the edges of the graph G, where a loop is a species that reacts with itself. For a loopless star with at least two leaves, Under_G(K) differs from sqrt(K/pi) by at most 202 for K>=30000. With one loop added at any vertex, the lower limit of Under_G(K)/K as K tends to infinity is at least 1/6728. The same holds for every connected graph with a loop and at least three vertices, and Under_G(K)<=K for every K>0. The constants are not claimed to be optimal. Lean proves 8 of 8 compared statements without external hypotheses. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",

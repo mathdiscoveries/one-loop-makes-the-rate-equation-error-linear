@@ -1,4 +1,4 @@
-# One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution (Lean 4)
+# One loop makes the rate-equation error linear (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 

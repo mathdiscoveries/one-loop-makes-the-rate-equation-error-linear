@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution
+  name: "One loop makes the rate-equation error linear"
   description: Molecules of d species are made at constant rates k_i>0 with sum K, diluted at rate 1 and removed in pairs
     at mass-action rates. E[T] is the stationary mean of the total copy number and T_ode the total of the positive solution
     of the rate equations. Under_G(K) is the supremum of E[T] - T_ode over all synthesis rates with sum K and all pair-removal
@@ -25,7 +25,7 @@ classification:
   - 92C42
   - 60K25
 sources:
-- title: One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution
+- title: "One loop makes the rate-equation error linear"
   authors:
   - Tyler B. Hughes
   id: "https://doi.org/10.5281/zenodo.25694550"

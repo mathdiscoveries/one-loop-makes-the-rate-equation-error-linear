@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "One self-annihilation loop changes the worst rate-equation undercount on multi-leaf stars from square-root to linear in total synthesis at unit dilution (Lean 4)"
+title: "One loop makes the rate-equation error linear (Lean 4)"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
