@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "7488f5f3bf9152d4efa881265e1c76e98d30b346c31a63f87a3ca32d9b217eed",
+  "sources_sha256": "818a5bc75dbf25c5c3cba79e1a77cd67d7a9f215022145057ccb06c74b05e46d",
   "discipline": "math-bio",
   "verdict": "PASS",
   "blocking_reds": 0,
@@ -472,5 +472,6 @@
       "fidelity": "exact",
       "notes": "Defines patternF5 as LoopGraph.ofEdges [(0, 1), (1, 2), (1, 1)] on Fin 3: the 3-vertex path 0 - 1 - 2 together with a self-loop at middle vertex 1."
     }
-  ]
+  ],
+  "shipped_source_files": 37
 }

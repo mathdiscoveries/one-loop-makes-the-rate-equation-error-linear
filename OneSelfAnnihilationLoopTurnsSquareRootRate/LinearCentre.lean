@@ -9,7 +9,7 @@ public import OneSelfAnnihilationLoopTurnsSquareRootRate.PatternNet
 public import OneSelfAnnihilationLoopTurnsSquareRootRate.Tail
 
 /-!
-# Theorem 1(b): bursts at a centre with a loop
+# Theorem 1(b): a centre with a loop and two neighbours
 
 A vertex `c` with a loop and two neighbours `b`, `j`. The construction keeps the three main pair-removal
 rates of Section 3 of the written proof: those of `c` with `b`, with `j` and with itself. Every other

@@ -4,7 +4,7 @@
 
 Statements and notation are as in `target.md`. Section 1 collects general facts. Section 2 proves Theorem 1(a), Section 3 proves Theorem 1(b), and Section 4 deduces Theorems 2 and 3. The square-root law for stars, used in Theorem 2, is proved in the Appendix.
 
-**Idea.** The rate equation lets two rare species react with each other at a macroscopic rate through a huge rate constant, although both concentrations are close to 0. In the stochastic system two rare molecules almost never coexist, so this flux is lost, and the molecules react with other partners instead. In the patterns F1-F4 the partner so consumed would otherwise have removed a molecule of an abundant species, and that species is left in excess. In F5 the mechanism is different. For large K, states with at least two molecules of the centre occur often enough to feed the quadratic self-removal, at the expense of the reaction with the abundant leaf (Section 5, remark 4).
+**Idea.** The rate equation lets two rare species react with each other at a macroscopic rate through a huge rate constant, although both concentrations are close to 0. In the stochastic system two rare molecules almost never coexist, so this flux is lost, and the molecules react with other partners instead. In the patterns F1-F4 the partner so consumed would otherwise have removed a molecule of an abundant species, and that species is left in excess. In F5 the mechanism is different. For the rates of Section 3 with eps = 1/58 and for large K, states with at least two molecules of the centre occur often enough to feed the quadratic self-removal: compared with the rate equation, it takes more molecules of the centre, and the reaction with the abundant leaf takes fewer (Section 5, remark 4).
 
 ## 1. General facts
 
@@ -196,11 +196,6 @@ In both cases Under_G(K) <= K, since E T <= K. So the undercount has exact order
 
      where o(K) refers to K -> infinity, with H large enough and s small enough for each K. At eps = 1/58 the right side is K/6728 - o(K), which is positive for large K. This bound says nothing for small K, where it may be negative.
    - *The leaf b is abundant.* The balance of N_0 gives E[N_0 N_b] <= k_0, and then the balance of N_b gives E N_b >= k_b - k_0 - 2 sigma >= K/4 - rs - 2 sigma. In the rate equation x_b >= K/2 - o(1) by Step 4.
-4. In Theorem 1(b) the extra flux through the loop is taken from the reaction of 0 with b. The proof does not need this, and here is the reason. Take eps = 1/58 and H and s as in the Conclusion of Section 3. The balances of N_0 and N_j, and the same difference of the rate equations, give
-
-        x_0 x_b - E[N_0 N_b] >= 2K(q - x_0^2) - m_j - x_0 - 2 sigma - o(1).
-
-   Here m_j = E N_j has order at most sqrt(K). Indeed, Step 4 of Section 2 applies to the loop at 0 with M = floor(N_0/2) and gives Kq <= (K/4) P(N_0 >= 1), so P(N_0 >= 1) >= 4q. Since E[N_0 N_j] <= K/H, we get P(N_j = 0) >= 4q - K/H, which stays above a positive constant because q >= eps/116 - o(1). By Lemma 1, m_j^2 P(N_j = 0) <= Var N_j <= 3K/2. With x_0 <= eps/2 + o(1) the right side is at least K(eps/58 - eps^2/2) - o(K) = K/6728 - o(K). So for all large K the rate equation overstates the flux to b by an amount of order K. For small K the term m_j can outweigh the others. The leaf b is abundant, since the balance of N_b - N_0 gives E N_b >= k_b - k_0 - 2 sigma, and k_b - k_0 is about K/4.
 
 ## Appendix. The square-root law for stars and star-loop forests
 

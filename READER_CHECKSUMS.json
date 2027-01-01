@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "BARRIERS.md",
@@ -19,6 +19,98 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearCentre.lean",
+      "source_sha256": "a0bc3907a595997594920fe0ec039ffb7a54f3ebbeb5ec04013feefed9e5cb1e",
+      "source_lines": 482,
+      "reader_sha256": "a0bc3907a595997594920fe0ec039ffb7a54f3ebbeb5ec04013feefed9e5cb1e",
+      "reader_lines": 482,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "07fe9243130f107b8731a4893f68db404180c5ffc20a2dcb8774b6c4722984f8",
+      "dossier_code_sha256": "e260c81133f61a281918b017efb3ee197ba119805137c3b52653f7a21b056e23",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/fidelity-packet-record.json",
       "source_sha256": "22ab4abd61e3a0f793a7d42c54c9d37e6ea6d229134d26be77cb70afb973b869",
       "source_lines": 136,
@@ -30,15 +122,15 @@
       "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/fidelity.json",
       "source_sha256": "f812ad3724fb3d520265669105490f40a48e746222878b212087214011eee093",
       "source_lines": 494,
-      "reader_sha256": "b8c0058af163b56b0969ec85f13159c9798653201601b7b295a11201dc6f6114",
-      "reader_lines": 476,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "859298b71f633af196d0a7ae058cf53a558f37674aa70890073354cd989deb2b",
+      "reader_lines": 477,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OneSelfAnnihilationLoopTurnsSquareRootRate/receipt.json",
-      "source_sha256": "b2af874644d6bc1846efac2598f0376bfee28def2de0d6a934e8cc9602397a58",
-      "source_lines": 5173,
-      "reader_sha256": "32b9bef211d48df677333398be7da5cf635bdbdb50751f50a24029a586a8ab50",
+      "source_sha256": "569e865a851329239c411b6d8f04917877fe7056124ba33bc90c9a80b5bd972a",
+      "source_lines": 5185,
+      "reader_sha256": "bc05a3e83a2641e6142f31f3f98ac5c9e7764f74cbc611e9fd64f6299a942670",
       "reader_lines": 4689,
       "summary": "standalone reader metadata export"
     },
@@ -60,10 +152,10 @@
     },
     {
       "path": "sources/lean-proof.md",
-      "source_sha256": "eff42d60b4be590805852976fc0d38b005bd1dc8f9ed4843f304dc1f1b55b199",
-      "source_lines": 186,
-      "reader_sha256": "ea466c9dbe262238ae3bfbd654a496b69fb79ea27ef0b23e4a75b99b4c1455c2",
-      "reader_lines": 188,
+      "source_sha256": "9ccfc719ee3979caab6fbada4f5bdc30a7065ac7c4194e06a068db811266e2cb",
+      "source_lines": 188,
+      "reader_sha256": "ca967b5cf3abfa9e45b00139ee2d21b86e4e427b476fd73c36c16ad05c045f0d",
+      "reader_lines": 190,
       "summary": "standalone reader metadata export"
     },
     {
@@ -76,10 +168,10 @@
     },
     {
       "path": "sources/proof.md",
-      "source_sha256": "aa201836b89e8629cd15bde7bab4b0d885465e872ed036997ba00be2698a5e56",
-      "source_lines": 419,
-      "reader_sha256": "0bc6e2d2ccb776723839070298914d5bd0f73c4b4bbd5ebd7298bc50a997d8c7",
-      "reader_lines": 421,
+      "source_sha256": "8e7d35b7665375ea38f620d8bca6f35ca2fe65cd4f7f464115108082199a2db1",
+      "source_lines": 414,
+      "reader_sha256": "ca84ab10ba3c3a2d17fb68351d3be3dad029bc4a3569a48d669ebba85de795bb",
+      "reader_lines": 416,
       "summary": "standalone reader metadata export"
     }
   ]

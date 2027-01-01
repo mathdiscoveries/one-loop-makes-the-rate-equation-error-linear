@@ -246,7 +246,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "OneSelfAnnihilationLoopTurnsSquareRootRate/Sanity.lean",
   "source_files": 37,
-  "sources_sha256": "7488f5f3bf9152d4efa881265e1c76e98d30b346c31a63f87a3ca32d9b217eed",
+  "sources_sha256": "818a5bc75dbf25c5c3cba79e1a77cd67d7a9f215022145057ccb06c74b05e46d",
   "per_file_sha256": {
     "OneSelfAnnihilationLoopTurnsSquareRootRate.lean": "cbda479a12b31f0fb449e7496cd4e44298c65135bf91f1d9746ce8ae61617c09",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Balance.lean": "e34affc299c573843427ff9caeb7195321588279806f618a125ef97b5c7ebe79",
@@ -258,7 +258,7 @@
     "OneSelfAnnihilationLoopTurnsSquareRootRate/FiniteChain.lean": "4324e6adae3913fb8fdc3526345bee6a2989a4ba5643c0496b6bb5c6355223eb",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Forest.lean": "5b87d4a3c0ee357b0733f9278fc9333208012da935c19264e20965ed2b3a21e7",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Graphs.lean": "9bbf946dd4e5613ea61192992d8df5ab63299283bf405fbcb1287054c716b80c",
-    "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearCentre.lean": "07fe9243130f107b8731a4893f68db404180c5ffc20a2dcb8774b6c4722984f8",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearCentre.lean": "a0bc3907a595997594920fe0ec039ffb7a54f3ebbeb5ec04013feefed9e5cb1e",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearInner.lean": "755c3923732c766af0a565e0f58043dd840f5bc88b77c23d86f0f1f134862780",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Main.lean": "4539f43932f58cca0f03845609b160209c1b366e304a9ab4973cfc61220c54ca",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Mills.lean": "25cf2b0f4e6ca82c97b77836f12ec6f840d32dafdfbeb3e94749de67354da12b",
@@ -298,7 +298,7 @@
     "OneSelfAnnihilationLoopTurnsSquareRootRate/FiniteChain.lean": "4324e6adae3913fb8fdc3526345bee6a2989a4ba5643c0496b6bb5c6355223eb",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Forest.lean": "5b87d4a3c0ee357b0733f9278fc9333208012da935c19264e20965ed2b3a21e7",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Graphs.lean": "9bbf946dd4e5613ea61192992d8df5ab63299283bf405fbcb1287054c716b80c",
-    "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearCentre.lean": "07fe9243130f107b8731a4893f68db404180c5ffc20a2dcb8774b6c4722984f8",
+    "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearCentre.lean": "a0bc3907a595997594920fe0ec039ffb7a54f3ebbeb5ec04013feefed9e5cb1e",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/LinearInner.lean": "755c3923732c766af0a565e0f58043dd840f5bc88b77c23d86f0f1f134862780",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Main.lean": "4539f43932f58cca0f03845609b160209c1b366e304a9ab4973cfc61220c54ca",
     "OneSelfAnnihilationLoopTurnsSquareRootRate/Mills.lean": "25cf2b0f4e6ca82c97b77836f12ec6f840d32dafdfbeb3e94749de67354da12b",
@@ -2403,39 +2403,26 @@
   "declarations_verified": 610,
   "axioms_stdout_sha256": "ed284805c1a01fede6b5d27ba86f98537f19e99d4fcaa93c97d4129a361a855a",
   "kernel_audit": {
+    "custom_definition_count": 182,
     "ok": true,
+    "spec_comparator_checked": 55,
+    "spec_comparator_definitions_checked": 47,
+    "spec_comparator_theorems_checked": 8,
+    "spec_helpers_compared": [
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm"
+    ],
+    "spec_mismatches": [],
     "theorem_types": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.bj": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.b self.j",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cb": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.c self.b",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cj": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.c self.j",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.inj": "∀ {d : Nat} {c b j : Fin d} {cb : Ne c b} {cj : Ne c j} {bj : Ne b j} {c_1 b_1 j_1 : Fin d} {cb_1 : Ne c_1 b_1}   {cj_1 : Ne c_1 j_1} {bj_1 : Ne b_1 j_1},   Eq { c := c, b := b, j := j, cb := cb, cj := cj, bj := bj }       { c := c_1, b := b_1, j := j_1, cb := cb_1, cj := cj_1, bj := bj_1 } →     And (Eq c c_1) (And (Eq b b_1) (Eq j j_1))",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.sizeOf_spec": "∀ {d : Nat} (c b j : Fin d) (cb : Ne c b) (cj : Ne c j) (bj : Ne b j),   Eq     ((OneSelfAnnihilationLoopTurnsSquareRootRate.Centre._sizeOf_inst d).sizeOf       { c := c, b := b, j := j, cb := cb, cj := cj, bj := bj })     (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd 1 ((Fin._sizeOf_inst d).sizeOf c)) ((Fin._sizeOf_inst d).sizeOf b))       ((Fin._sizeOf_inst d).sizeOf j))",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop.eq_1": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (v : Fin d),   Eq (G.addLoop v) { Adj := fun i j => Or (G.Adj i j) (And (Eq i v) (Eq j v)), symm := ⋯ }",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_of_adj": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) {i j : Fin d},   G.Adj i j → Set.instMembership.mem (G.component i) j",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_self": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (i : Fin d),   Set.instMembership.mem (G.component i) i",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.inj": "∀ {d : Nat} {Adj : Fin d → Fin d → Prop} {symm : ∀ (i j : Fin d), Adj i j → Adj j i} {Adj_1 : Fin d → Fin d → Prop}   {symm_1 : ∀ (i j : Fin d), Adj_1 i j → Adj_1 j i},   Eq { Adj := Adj, symm := symm } { Adj := Adj_1, symm := symm_1 } → Eq Adj Adj_1",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.sizeOf_spec": "∀ {d : Nat} (Adj : Fin d → Fin d → Prop) (symm : ∀ (i j : Fin d), Adj i j → Adj j i),   Eq ((OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph._sizeOf_inst d).sizeOf { Adj := Adj, symm := symm }) 1",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges.eq_1": "∀ {d : Nat} (E : List (Prod (Fin d) (Fin d))),   Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges E)     {       Adj := fun i j =>         Or (List.instMembership.mem E { fst := i, snd := j }) (List.instMembership.mem E { fst := j, snd := i }),       symm := ⋯ }",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (i j : Fin d), self.Adj i j → self.Adj j i",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ab": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.a s) (self.b t)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.dep": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Eq (self.a s) (self.a t) → Eq (self.b s) (self.b t)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ia": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.i s) (self.a t)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ib": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.i s) (self.b t)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.inj": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι), Function.Injective self.i",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.invol": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (t : ι), Eq (self.σ (self.σ t)) t",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.inj": "∀ {d : Nat} {ι : Type} {i a b : ι → Fin d} {σ : ι → ι} {invol : ∀ (t : ι), Eq (σ (σ t)) t} {inj : Function.Injective i}   {ia : ∀ (s t : ι), Ne (i s) (a t)} {ib : ∀ (s t : ι), Ne (i s) (b t)} {ab : ∀ (s t : ι), Ne (a s) (b t)}   {dep : ∀ (s t : ι), Eq (a s) (a t) → Eq (b s) (b t)} {i_1 a_1 b_1 : ι → Fin d} {σ_1 : ι → ι}   {invol_1 : ∀ (t : ι), Eq (σ_1 (σ_1 t)) t} {inj_1 : Function.Injective i_1} {ia_1 : ∀ (s t : ι), Ne (i_1 s) (a_1 t)}   {ib_1 : ∀ (s t : ι), Ne (i_1 s) (b_1 t)} {ab_1 : ∀ (s t : ι), Ne (a_1 s) (b_1 t)}   {dep_1 : ∀ (s t : ι), Eq (a_1 s) (a_1 t) → Eq (b_1 s) (b_1 t)},   Eq { i := i, a := a, b := b, σ := σ, invol := invol, inj := inj, ia := ia, ib := ib, ab := ab, dep := dep }       { i := i_1, a := a_1, b := b_1, σ := σ_1, invol := invol_1, inj := inj_1, ia := ia_1, ib := ib_1, ab := ab_1,         dep := dep_1 } →     And (Eq i i_1) (And (Eq a a_1) (And (Eq b b_1) (Eq σ σ_1)))",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.sizeOf_spec": "∀ {d : Nat} {ι : Type} [inst : SizeOf ι] (i a b : ι → Fin d) (σ : ι → ι) (invol : ∀ (t : ι), Eq (σ (σ t)) t)   (inj : Function.Injective i) (ia : ∀ (s t : ι), Ne (i s) (a t)) (ib : ∀ (s t : ι), Ne (i s) (b t))   (ab : ∀ (s t : ι), Ne (a s) (b t)) (dep : ∀ (s t : ι), Eq (a s) (a t) → Eq (b s) (b t)),   Eq     ((OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern._sizeOf_inst d ι).sizeOf       { i := i, a := a, b := b, σ := σ, invol := invol, inj := inj, ia := ia, ib := ib, ab := ab, dep := dep })     1",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.contains_self": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.ContainsCopy G",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous": "Exists fun m => Exists fun x => True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous": "Exists fun m => Exists fun x => True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges.eq_1": "∀ (d : Nat),   Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges d)     (OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges List.nil)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.eq": "∀ {d : Nat} {k : Fin d → Real} {a : Fin d → Fin d → Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced k a m g →     ∀ (v : Fin d), Eq (k v) (instHAdd.hAdd (m v) (Finset.univ.sum fun w => instHMul.hMul (a v w) (g v w)))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.g_nonneg": "∀ {d : Nat} {k : Fin d → Real} {a : Fin d → Fin d → Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced k a m g → ∀ (v w : Fin d), Real.instLE.le 0 (g v w)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.m_nonneg": "∀ {d : Nat} {k : Fin d → Real} {a : Fin d → Fin d → Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced k a m g → ∀ (v : Fin d), Real.instLE.le 0 (m v)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.sum": "∀ {d : Nat} {k : Fin d → Real} {a : Fin d → Fin d → Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced k a m g →     ∀ (φ : Fin d → Real),       Eq (Finset.univ.sum fun v => instHMul.hMul (φ v) (k v))         (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (φ v) (m v))           (Finset.univ.sum fun v => Finset.univ.sum fun w => instHMul.hMul (φ v) (instHMul.hMul (a v w) (g v w))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.symm": "∀ {d : Nat} {k : Fin d → Real} {a : Fin d → Fin d → Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced k a m g → ∀ (v w : Fin d), Eq (g v w) (g w v)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.balance": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d) {K ε H : Real} {m : Fin d → Real}   {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced (P.rate K ε) (P.coeff K H) m g →     ∀ (φ : Fin d → Real),       Eq         (instHAdd.hAdd           (instHAdd.hAdd             (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (φ v) (P.out v))               (instHMul.hMul (instHDiv.hDiv K 4) (φ P.c)))             (instHMul.hMul (instHDiv.hDiv (instHMul.hMul (instHSub.hSub 1 ε) K) 4) (φ P.j)))           (instHMul.hMul             (instHSub.hSub (instHAdd.hAdd (instHDiv.hDiv K 2) (instHDiv.hDiv (instHMul.hMul ε K) 4)) P.outs) (φ P.b)))         (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (φ v) (m v))           (instHAdd.hAdd             (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd (φ P.c) (φ P.b)) (g P.c P.b))               (instHMul.hMul (instHMul.hMul H (instHAdd.hAdd (φ P.c) (φ P.j))) (g P.c P.j)))             (instHMul.hMul (instHMul.hMul (instHMul.hMul 2 K) (φ P.c)) (g P.c P.c))))",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.bj": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.b self.j",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cb": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.c self.b",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.centre_le": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),   Real.instLE.le (n P.c).cast     (instHAdd.hAdd (instHAdd.hAdd (P.one n) (OneSelfAnnihilationLoopTurnsSquareRootRate.pr P.c P.c n))       (OneSelfAnnihilationLoopTurnsSquareRootRate.pr P.c P.j n))",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.cj": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d), Ne self.c self.j",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff.eq_1": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d) (K H : Real) (u v : Fin d),   Eq (P.coeff K H u v)     (instHAdd.hAdd       (instHAdd.hAdd         (instHAdd.hAdd           (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c u)             (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.b v))           (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.b u)             (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c v)))         (instHMul.hMul H           (instHAdd.hAdd             (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c u)               (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.j v))             (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.j u)               (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c v)))))       (instHMul.hMul (instHMul.hMul 2 K)         (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c u)           (OneSelfAnnihilationLoopTurnsSquareRootRate.ind P.c v))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff_nonneg": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d) {K H : Real},   Real.instLE.le 0 K → Real.instLE.le 0 H → ∀ (u v : Fin d), Real.instLE.le 0 (P.coeff K H u v)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.coeff_pos_adj": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},   G.Adj P.c P.b →     G.Adj P.c P.j → G.Adj P.c P.c → ∀ {K H : Real} {u v : Fin d}, Real.instLT.lt 0 (P.coeff K H u v) → G.Adj u v",
@@ -2443,7 +2430,9 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.flux_lower": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d}   {p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p →     ∀ {K ε H : Real},       Real.instLE.le 1 K →         Eq S.K K →           Eq S.k (P.rate K ε) →             Eq S.a (P.coeff K H) →               Real.instLE.le 0 ε →                 Real.instLE.le (instHPow.hPow K 2) H →                   Real.instLE.le (instHSub.hSub (instHDiv.hDiv (instHMul.hMul ε K) 58) 82)                     (instHMul.hMul (instHMul.hMul 2 K)                       (OneSelfAnnihilationLoopTurnsSquareRootRate.Ex p                         (OneSelfAnnihilationLoopTurnsSquareRootRate.pr P.c P.c)))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.gen_two_ge": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {K H : Real},   Real.instLE.le 0 K →     Eq S.a (P.coeff K H) →       ∀ (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),         Real.instLE.le           (instHSub.hSub (instHMul.hMul (S.k P.c) (P.one n))             (instHAdd.hAdd               (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd (instHDiv.hDiv (S.k P.j) 2) 1) (instHMul.hMul 3 K))                 (OneSelfAnnihilationLoopTurnsSquareRootRate.pr P.c P.c n))               (OneSelfAnnihilationLoopTurnsSquareRootRate.tail K n)))           (S.gen P.two n)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.linear": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},   G.Adj P.c P.b →     G.Adj P.c P.j →       G.Adj P.c P.c →         Exists fun c₀ =>           Filter.Eventually             (fun K =>               Real.instLE.le (instHSub.hSub (instHMul.hMul (1 / 6728) K) c₀)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K))             Filter.atTop",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.inj": "∀ {d : Nat} {c b j : Fin d} {cb : Ne c b} {cj : Ne c j} {bj : Ne b j} {c_1 b_1 j_1 : Fin d} {cb_1 : Ne c_1 b_1}   {cj_1 : Ne c_1 j_1} {bj_1 : Ne b_1 j_1},   Eq { c := c, b := b, j := j, cb := cb, cj := cj, bj := bj }       { c := c_1, b := b_1, j := j_1, cb := cb_1, cj := cj_1, bj := bj_1 } →     And (Eq c c_1) (And (Eq b b_1) (Eq j j_1))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.injEq": "∀ {d : Nat} (c b j : Fin d) (cb : Ne c b) (cj : Ne c j) (bj : Ne b j) (c_1 b_1 j_1 : Fin d) (cb_1 : Ne c_1 b_1)   (cj_1 : Ne c_1 j_1) (bj_1 : Ne b_1 j_1),   Eq     (Eq { c := c, b := b, j := j, cb := cb, cj := cj, bj := bj }       { c := c_1, b := b_1, j := j_1, cb := cb_1, cj := cj_1, bj := bj_1 })     (And (Eq c c_1) (And (Eq b b_1) (Eq j j_1)))",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.mk.sizeOf_spec": "∀ {d : Nat} (c b j : Fin d) (cb : Ne c b) (cj : Ne c j) (bj : Ne b j),   Eq     ((OneSelfAnnihilationLoopTurnsSquareRootRate.Centre._sizeOf_inst d).sizeOf       { c := c, b := b, j := j, cb := cb, cj := cj, bj := bj })     (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd 1 ((Fin._sizeOf_inst d).sizeOf c)) ((Fin._sizeOf_inst d).sizeOf b))       ((Fin._sizeOf_inst d).sizeOf j))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.ode_upper": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {x : Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x →     ∀ {K ε H : Real},       Eq S.k (P.rate K ε) →         Eq S.a (P.coeff K H) →           Real.instLT.lt 0 ε →             Real.instLT.lt ε 1 →               Real.instLE.le 1 K →                 Real.instLE.le (instHMul.hMul 8 (instHAdd.hAdd P.outs 2)) K →                   Real.instLE.le                       (instHMul.hMul K (instHAdd.hAdd (instHAdd.hAdd 1 K) (instHMul.hMul 2 (instHPow.hPow K 2)))) H →                     And (Real.instLE.le (x P.c) 1)                       (Real.instLE.le (instHMul.hMul (instHMul.hMul 2 K) (instHMul.hMul (x P.c) (x P.c)))                         (instHAdd.hAdd                           (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul K (instHPow.hPow ε 2)) 2)                             (instHMul.hMul 4 (instHAdd.hAdd P.outs 2)))                           (instHMul.hMul 8 (instHPow.hPow (instHAdd.hAdd P.outs 2) 2))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.one.eq_1": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d)   (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),   Eq (P.one n) (ite (Eq (n P.c) (instHAdd.hAdd (n P.j) 1)) 1 0)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre.one_tame": "∀ {d : Nat} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Centre d),   OneSelfAnnihilationLoopTurnsSquareRootRate.Tame P.one",
@@ -2588,13 +2577,20 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.sum_eq": "∀ {d : Nat} {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d} (self : G.Parts) (F : Fin d → Real),   Eq (Finset.univ.sum fun i => F i)     (instHAdd.hAdd (self.Z.sum fun z => instHAdd.hAdd (F z) ((self.L z).sum fun i => F i))       (instHAdd.hAdd (self.O.sum fun i => F i) (self.I.sum fun i => F i)))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.undercount_split": "∀ {d : Nat} {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d} (P : G.Parts)   {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d}   {p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p →     ∀ {x : Fin d → Real},       Eq         (instHSub.hSub (OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p)           (OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal x))         (instHAdd.hAdd           (P.Z.sum fun z =>             instHSub.hSub               (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.Ex p fun n => (n z).cast)                 ((P.L z).sum fun i => OneSelfAnnihilationLoopTurnsSquareRootRate.Ex p fun n => (n i).cast))               (instHAdd.hAdd (x z) ((P.L z).sum fun i => x i)))           (instHAdd.hAdd             (P.O.sum fun i => instHSub.hSub (OneSelfAnnihilationLoopTurnsSquareRootRate.Ex p fun n => (n i).cast) (x i))             (P.I.sum fun i =>               instHSub.hSub (OneSelfAnnihilationLoopTurnsSquareRootRate.Ex p fun n => (n i).cast) (x i))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Parts.upper": "∀ {d : Nat} {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d} (P : G.Parts)   {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d},   S.SupportedOn G →     ∀ {p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → Real},       OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p →         ∀ {x : Fin d → Real},           OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x →             Real.instLE.le               (instHSub.hSub (OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal x))               (instHAdd.hAdd                 (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul P.Z.card.cast S.K) Real.pi).sqrt                   (instHMul.hMul 202 P.Z.card.cast))                 P.O.card.cast)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop.eq_1": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (v : Fin d),   Eq (G.addLoop v) { Adj := fun i j => Or (G.Adj i j) (And (Eq i v) (Eq j v)), symm := ⋯ }",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.component_eq_of_mem": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) {i j : Fin d},   Set.instMembership.mem (G.component i) j → Eq (G.component j) (G.component i)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub.eq_1": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (i : Fin d),   Eq (G.hub i) (if h : G.IsStar (G.component i) then Exists.choose h else i)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub_eq_of_component": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) {i j : Fin d},   Eq (G.component j) (G.component i) → G.IsStar (G.component i) → Eq (G.hub j) (G.hub i)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.hub_spec": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) {i : Fin d},   G.IsStar (G.component i) →     And (Set.instMembership.mem (G.component i) (G.hub i))       (And (Exists fun l => And (Set.instMembership.mem (G.component i) l) (Ne l (G.hub i)))         (∀ (a : Fin d),           Set.instMembership.mem (G.component i) a →             ∀ (b : Fin d),               Set.instMembership.mem (G.component i) b →                 Iff (G.Adj a b) (Or (And (Eq a (G.hub i)) (Ne b (G.hub i))) (And (Ne a (G.hub i)) (Eq b (G.hub i))))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.loopCount.eq_1": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d),   Eq G.loopCount (Set.ofPred fun s => And (G.IsComponent s) (G.IsLoneLoop s)).ncard",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_of_adj": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) {i j : Fin d},   G.Adj i j → Set.instMembership.mem (G.component i) j",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mem_component_self": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (i : Fin d),   Set.instMembership.mem (G.component i) i",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.inj": "∀ {d : Nat} {Adj : Fin d → Fin d → Prop} {symm : ∀ (i j : Fin d), Adj i j → Adj j i} {Adj_1 : Fin d → Fin d → Prop}   {symm_1 : ∀ (i j : Fin d), Adj_1 i j → Adj_1 j i},   Eq { Adj := Adj, symm := symm } { Adj := Adj_1, symm := symm_1 } → Eq Adj Adj_1",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.injEq": "∀ {d : Nat} (Adj : Fin d → Fin d → Prop) (symm : ∀ (i j : Fin d), Adj i j → Adj j i) (Adj_1 : Fin d → Fin d → Prop)   (symm_1 : ∀ (i j : Fin d), Adj_1 i j → Adj_1 j i),   Eq (Eq { Adj := Adj, symm := symm } { Adj := Adj_1, symm := symm_1 }) (Eq Adj Adj_1)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk.sizeOf_spec": "∀ {d : Nat} (Adj : Fin d → Fin d → Prop) (symm : ∀ (i j : Fin d), Adj i j → Adj j i),   Eq ((OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph._sizeOf_inst d).sizeOf { Adj := Adj, symm := symm }) 1",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges.eq_1": "∀ {d : Nat} (E : List (Prod (Fin d) (Fin d))),   Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges E)     {       Adj := fun i j =>         Or (List.instMembership.mem E { fst := i, snd := j }) (List.instMembership.mem E { fst := j, snd := i }),       symm := ⋯ }",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.starCount.eq_1": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d),   Eq G.starCount (Set.ofPred fun s => And (G.IsComponent s) (G.IsStar s)).ncard",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm": "∀ {d : Nat} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (i j : Fin d), self.Adj i j → self.Adj j i",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.centre": "∀ {d : Nat} {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {z : Fin d} {L : Finset (Fin d)},   S.IsStarAt z L → ∀ (j : Fin d), Not (SetLike.instMembership.mem L j) → Eq (S.c z j) 0",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.gen_lead": "∀ {d : Nat} {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {z : Fin d} {L : Finset (Fin d)},   S.IsStarAt z L →     ∀ (θ : Fin d → Real) (G : Real → Real) (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),       Eq (S.gen (fun n => G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n)) n)         (instHAdd.hAdd           (instHAdd.hAdd             (instHAdd.hAdd               (instHMul.hMul (S.k z)                 (instHSub.hSub (G (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n) 1))                   (G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n))))               (L.sum fun i =>                 instHMul.hMul (S.k i)                   (instHSub.hSub                     (G                       (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n)                         (Real.instNeg.neg (θ i))))                     (G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n)))))             (instHAdd.hAdd               (instHMul.hMul (n z).cast                 (instHSub.hSub (G (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n) (-1)))                   (G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n))))               (L.sum fun i =>                 instHMul.hMul (n i).cast                   (instHSub.hSub (G (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n) (θ i)))                     (G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n))))))           (L.sum fun i =>             instHMul.hMul (instHMul.hMul (instHMul.hMul (S.c z i) (n z).cast) (n i).cast)               (instHSub.hSub                 (G                   (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n)                     (Real.instNeg.neg (instHSub.hSub 1 (θ i)))))                 (G (OneSelfAnnihilationLoopTurnsSquareRootRate.lead z L θ n)))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.IsStarAt.leaf": "∀ {d : Nat} {S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d} {z : Fin d} {L : Finset (Fin d)},   S.IsStarAt z L → ∀ (i : Fin d), SetLike.instMembership.mem L i → ∀ (j : Fin d), Ne j z → Eq (S.c i j) 0",
@@ -2690,17 +2686,25 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.toReal_target": "∀ {d : Nat} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d) (ρ : OneSelfAnnihilationLoopTurnsSquareRootRate.Rx d)   (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),   Ne (S.rate ρ n) 0 →     Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.toReal (OneSelfAnnihilationLoopTurnsSquareRootRate.target ρ n))       (instHAdd.hAdd (OneSelfAnnihilationLoopTurnsSquareRootRate.toReal n)         (OneSelfAnnihilationLoopTurnsSquareRootRate.jump ρ))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.two_mul_pairRate": "∀ {d : Nat} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d)   (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d),   Eq (instHMul.hMul 2 (S.pairRate n))     (Finset.univ.sum fun i =>       Finset.univ.sum fun j => instHMul.hMul (S.a i j) (OneSelfAnnihilationLoopTurnsSquareRootRate.pr i j n))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.a_le_b": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι]   {κ η K w H : Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced (P.rate κ η) (P.coeff K w H) m g →     Real.instLE.le 0 K → ∀ (t : ι), Real.instLE.le (m (P.a t)) (m (P.b t))",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ab": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.a s) (self.b t)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.balance": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι]   {κ η K w H : Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced (P.rate κ η) (P.coeff K w H) m g →     ∀ (φ : Fin d → Real),       Eq         (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (φ v) (P.out v))           (Finset.univ.sum fun t =>             instHAdd.hAdd (instHMul.hMul κ (φ (P.i t)))               (instHMul.hMul (instHMul.hMul (instHAdd.hAdd 1 η) κ) (instHAdd.hAdd (φ (P.a t)) (φ (P.b t))))))         (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (φ v) (m v))           (Finset.univ.sum fun t =>             instHAdd.hAdd               (instHAdd.hAdd                 (instHMul.hMul (instHMul.hMul K (instHAdd.hAdd (φ (P.i t)) (φ (P.a t)))) (g (P.i t) (P.a t)))                 (instHMul.hMul (instHMul.hMul w (instHAdd.hAdd (φ (P.a t)) (φ (P.b t)))) (g (P.a t) (P.b t))))               (instHMul.hMul (instHMul.hMul H (φ (P.i t))) (g (P.i t) (P.i (P.σ t))))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff.eq_1": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι] (K w H : Real)   (u v : Fin d),   Eq (P.coeff K w H u v)     (Finset.univ.sum fun t =>       instHAdd.hAdd         (instHAdd.hAdd           (instHMul.hMul K             (instHAdd.hAdd               (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.i t) u)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.a t) v))               (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.a t) u)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.i t) v))))           (instHMul.hMul w             (instHAdd.hAdd               (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.a t) u)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.b t) v))               (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.b t) u)                 (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.a t) v)))))         (instHMul.hMul H           (instHMul.hMul (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.i t) u)             (OneSelfAnnihilationLoopTurnsSquareRootRate.ind (P.i (P.σ t)) v))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_nonneg": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι] {K w H : Real},   Real.instLE.le 0 K → Real.instLE.le 0 w → Real.instLE.le 0 H → ∀ (u v : Fin d), Real.instLE.le 0 (P.coeff K w H u v)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_pos_adj": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι]   {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},   (∀ (t : ι), G.Adj (P.i t) (P.a t)) →     (∀ (t : ι), G.Adj (P.a t) (P.b t)) →       (∀ (t : ι), G.Adj (P.i t) (P.i (P.σ t))) →         ∀ {K w H : Real} {u v : Fin d}, Real.instLT.lt 0 (P.coeff K w H u v) → G.Adj u v",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.coeff_symm": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι] (K w H : Real)   (u v : Fin d), Eq (P.coeff K w H u v) (P.coeff K w H v u)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.dep": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Eq (self.a s) (self.a t) → Eq (self.b s) (self.b t)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.grows": "∀ {d h : Nat} {ι : Type} [Fintype ι] [Nonempty ι] (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern h ι)   {H : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph h},   (∀ (t : ι), H.Adj (P.i t) (P.a t)) →     (∀ (t : ι), H.Adj (P.a t) (P.b t)) →       (∀ (t : ι), H.Adj (P.i t) (P.i (P.σ t))) →         ∀ {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},           G.ContainsCopy H → OneSelfAnnihilationLoopTurnsSquareRootRate.GrowsAt (1 / 3) G",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ia": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.i s) (self.a t)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.ib": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (s t : ι),   Ne (self.i s) (self.b t)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.inj": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι), Function.Injective self.i",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.invol": "∀ {d : Nat} {ι : Type} (self : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (t : ι), Eq (self.σ (self.σ t)) t",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.le_coeff": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι] {K w H : Real},   Real.instLE.le 0 K →     Real.instLE.le 0 w →       Real.instLE.le 0 H →         ∀ (t : ι),           And (Real.instLE.le w (P.coeff K w H (P.a t) (P.b t)))             (Real.instLE.le H (P.coeff K w H (P.i t) (P.i (P.σ t))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.le_sgn": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [inst : Fintype ι]   {κ η K w H : Real} {m : Fin d → Real} {g : Fin d → Fin d → Real},   OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced (P.rate κ η) (P.coeff K w H) m g →     Real.instLE.le (Finset.univ.sum fun v => m v)       (instHAdd.hAdd (Finset.univ.sum fun v => instHMul.hMul (P.sgn v) (m v))         (instHMul.hMul 2 (Finset.univ.sum fun t => m (P.a t))))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.linear": "∀ {d : Nat} {ι : Type} [Fintype ι] (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) [Nonempty ι]   {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},   (∀ (t : ι), G.Adj (P.i t) (P.a t)) →     (∀ (t : ι), G.Adj (P.a t) (P.b t)) →       (∀ (t : ι), G.Adj (P.i t) (P.i (P.σ t))) →         ∀ {ε : Real},           Real.instLT.lt 0 ε →             Filter.Eventually               (fun K =>                 Real.instLE.le (instHMul.hMul (instHSub.hSub (1 / 3) ε) K)                   (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K))               Filter.atTop",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.lower": "∀ {d : Nat} {ι : Type} [inst : Fintype ι] (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι)   {G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d},   (∀ (t : ι), G.Adj (P.i t) (P.a t)) →     (∀ (t : ι), G.Adj (P.a t) (P.b t)) →       (∀ (t : ι), G.Adj (P.i t) (P.i (P.σ t))) →         ∀ {K κ η C g : Real},           Real.instLT.lt 0 K →             Real.instLT.lt 0 κ →               Real.instLE.le κ K →                 Real.instLE.le 0 η →                   Real.instLT.lt 0 C →                     Real.instLT.lt 0 g →                       Eq (Finset.univ.sum fun v => P.rate κ η v) K →                         Real.instLE.le (instHMul.hMul (instHAdd.hAdd 1 C) (instHMul.hMul g K))                             (instHSub.hSub (instHMul.hMul η κ) (instHDiv.hDiv (instHMul.hMul 3 C) 2)) →                           Real.instLE.le                             (instHMul.hMul (Fintype.card ι).cast                               (instHSub.hSub                                 (instHSub.hSub (instHSub.hSub κ 1)                                   (instHMul.hMul 2                                     (instHAdd.hAdd (instHDiv.hDiv 6 (instHPow.hPow g 2)) (instHDiv.hDiv 2 g))))                                 (instHMul.hMul 2 (instHDiv.hDiv K C.sqrt))))                             (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.inj": "∀ {d : Nat} {ι : Type} {i a b : ι → Fin d} {σ : ι → ι} {invol : ∀ (t : ι), Eq (σ (σ t)) t} {inj : Function.Injective i}   {ia : ∀ (s t : ι), Ne (i s) (a t)} {ib : ∀ (s t : ι), Ne (i s) (b t)} {ab : ∀ (s t : ι), Ne (a s) (b t)}   {dep : ∀ (s t : ι), Eq (a s) (a t) → Eq (b s) (b t)} {i_1 a_1 b_1 : ι → Fin d} {σ_1 : ι → ι}   {invol_1 : ∀ (t : ι), Eq (σ_1 (σ_1 t)) t} {inj_1 : Function.Injective i_1} {ia_1 : ∀ (s t : ι), Ne (i_1 s) (a_1 t)}   {ib_1 : ∀ (s t : ι), Ne (i_1 s) (b_1 t)} {ab_1 : ∀ (s t : ι), Ne (a_1 s) (b_1 t)}   {dep_1 : ∀ (s t : ι), Eq (a_1 s) (a_1 t) → Eq (b_1 s) (b_1 t)},   Eq { i := i, a := a, b := b, σ := σ, invol := invol, inj := inj, ia := ia, ib := ib, ab := ab, dep := dep }       { i := i_1, a := a_1, b := b_1, σ := σ_1, invol := invol_1, inj := inj_1, ia := ia_1, ib := ib_1, ab := ab_1,         dep := dep_1 } →     And (Eq i i_1) (And (Eq a a_1) (And (Eq b b_1) (Eq σ σ_1)))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.injEq": "∀ {d : Nat} {ι : Type} (i a b : ι → Fin d) (σ : ι → ι) (invol : ∀ (t : ι), Eq (σ (σ t)) t) (inj : Function.Injective i)   (ia : ∀ (s t : ι), Ne (i s) (a t)) (ib : ∀ (s t : ι), Ne (i s) (b t)) (ab : ∀ (s t : ι), Ne (a s) (b t))   (dep : ∀ (s t : ι), Eq (a s) (a t) → Eq (b s) (b t)) (i_1 a_1 b_1 : ι → Fin d) (σ_1 : ι → ι)   (invol_1 : ∀ (t : ι), Eq (σ_1 (σ_1 t)) t) (inj_1 : Function.Injective i_1) (ia_1 : ∀ (s t : ι), Ne (i_1 s) (a_1 t))   (ib_1 : ∀ (s t : ι), Ne (i_1 s) (b_1 t)) (ab_1 : ∀ (s t : ι), Ne (a_1 s) (b_1 t))   (dep_1 : ∀ (s t : ι), Eq (a_1 s) (a_1 t) → Eq (b_1 s) (b_1 t)),   Eq     (Eq { i := i, a := a, b := b, σ := σ, invol := invol, inj := inj, ia := ia, ib := ib, ab := ab, dep := dep }       { i := i_1, a := a_1, b := b_1, σ := σ_1, invol := invol_1, inj := inj_1, ia := ia_1, ib := ib_1, ab := ab_1,         dep := dep_1 })     (And (Eq i i_1) (And (Eq a a_1) (And (Eq b b_1) (Eq σ σ_1))))",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.mk.sizeOf_spec": "∀ {d : Nat} {ι : Type} [inst : SizeOf ι] (i a b : ι → Fin d) (σ : ι → ι) (invol : ∀ (t : ι), Eq (σ (σ t)) t)   (inj : Function.Injective i) (ia : ∀ (s t : ι), Ne (i s) (a t)) (ib : ∀ (s t : ι), Ne (i s) (b t))   (ab : ∀ (s t : ι), Ne (a s) (b t)) (dep : ∀ (s t : ι), Eq (a s) (a t) → Eq (b s) (b t)),   Eq     ((OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern._sizeOf_inst d ι).sizeOf       { i := i, a := a, b := b, σ := σ, invol := invol, inj := inj, ia := ia, ib := ib, ab := ab, dep := dep })     1",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_a": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (t : ι), Eq (P.out (P.a t)) 0",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_b": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (t : ι), Eq (P.out (P.b t)) 0",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern.out_i": "∀ {d : Nat} {ι : Type} (P : OneSelfAnnihilationLoopTurnsSquareRootRate.Pattern d ι) (t : ι), Eq (P.out (P.i t)) 0",
@@ -2723,6 +2727,7 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_centre": "((OneSelfAnnihilationLoopTurnsSquareRootRate.star 2).addLoop 0).ContainsCopy   OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg": "Not   ((OneSelfAnnihilationLoopTurnsSquareRootRate.star 2).ContainsCopy     OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg_card": "Not   ((OneSelfAnnihilationLoopTurnsSquareRootRate.star 1).ContainsCopy     OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.contains_self": "∀ {d : Nat} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.ContainsCopy G",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test": "Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.count (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty))) 5",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test_neg": "Ne (OneSelfAnnihilationLoopTurnsSquareRootRate.count (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty))) 6",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test": "Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.e 1) (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))",
@@ -2771,10 +2776,12 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test_neg": "Not (OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4.Adj 0 3)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test": "And (OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5.Adj 0 1)   (And (OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5.Adj 1 2)     (OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5.Adj 1 1))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test_neg": "Not (OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5.Adj 2 2)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous": "Exists fun m => Exists fun x => True",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_one_connected": "(OneSelfAnnihilationLoopTurnsSquareRootRate.star 1).Connected",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test": "And ((OneSelfAnnihilationLoopTurnsSquareRootRate.star 2).Adj 0 1)   ((OneSelfAnnihilationLoopTurnsSquareRootRate.star 2).Adj 2 0)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg": "Not ((OneSelfAnnihilationLoopTurnsSquareRootRate.star 2).Adj 1 2)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg_loop": "∀ (m : Nat) (v : Fin (instHAdd.hAdd m 1)), Not ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).Adj v v)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous": "Exists fun m => Exists fun x => True",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.state_test": "Eq (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty) 0) 1",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.state_test_neg": "Ne (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty)) (Matrix.vecCons 2 (Matrix.vecCons 1 Matrix.vecEmpty))",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_edge_nonvacuous": "Exists fun d =>   Exists fun G =>     And G.Connected       (And (Exists fun i => Exists fun j => G.Adj i j)         (Not           (Exists fun c =>             And (Real.instLT.lt 0 c)               (Filter.Eventually                 (fun K =>                   Real.instLE.le c (instHDiv.hDiv (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) K))                 Filter.atTop))))",
@@ -2812,6 +2819,7 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.hasSum_state_one": "∀ {f : Nat → Real} {a : Real}, HasSum f a → HasSum (fun n => f (n 0)) a",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet.eq_1": "Eq OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet   { k := Matrix.vecCons 5 (Matrix.vecCons 9 Matrix.vecEmpty),     c :=       Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 2 (Matrix.vecCons 3 Matrix.vecEmpty)) Matrix.vecEmpty),     k_pos := ⋯, c_nonneg := ⋯, c_symm := ⋯ }",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet_isSteady": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.mixNet fun x => 1",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges.eq_1": "∀ (d : Nat),   Eq (OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges d)     (OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges List.nil)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges_not_adj": "∀ {d : Nat} (i j : Fin d), Not ((OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.noEdges d).Adj i j)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet.eq_1": "Eq OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet   { k := Matrix.vecCons 3 (Matrix.vecCons 4 Matrix.vecEmpty),     c :=       Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) Matrix.vecEmpty),     k_pos := ⋯, c_nonneg := ⋯, c_symm := ⋯ }",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet_isSteady": "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady OneSelfAnnihilationLoopTurnsSquareRootRate.Tests.pairNet   (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty))",
@@ -3016,7 +3024,6 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_star_one_le": "∀ (K : Real),   Real.instLE.le     (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star 1) K)     K.sqrt",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∀ {d : Nat},   instLENat.le 1 d →     ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : Real),       Real.instLT.lt 0 K →         And (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K).Nonempty           (And             (IsLUB (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K)               (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K))             (Real.instLE.le (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) K))"
     },
-    "verify_axiom_queries_count": 610,
     "trusted_definition_surface": [
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced (OneSelfAnnihilationLoopTurnsSquareRootRate.SymmGen)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.Centre (OneSelfAnnihilationLoopTurnsSquareRootRate.LinearCentre)",
@@ -3201,129 +3208,94 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts (OneSelfAnnihilationLoopTurnsSquareRootRate.Defs)",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.Defs)"
     ],
-    "custom_definition_count": 182,
-    "spec_comparator_checked": 55,
-    "spec_comparator_theorems_checked": 8,
-    "spec_comparator_definitions_checked": 47,
-    "spec_helpers_compared": [
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.symm"
-    ],
-    "spec_mismatches": []
+    "verify_axiom_queries_count": 610
   },
   "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "(∀ (m : ℕ), 2 ≤ m → ∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (m : ℕ), 2 ≤ m → ∀ (v : Fin (m + 1)) (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v) K) ∧ ∀ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), 3 ≤ d → G.Connected → (∃ (v : Fin d), G.Adj v v) → (∀ (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "∀ {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), (∃! p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p) ∧ (∃! x : Fin d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x) ∧ ∀ (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ), OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p → (∀ (m : ℕ), Summable fun (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) => ↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) ^ m * p n) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p ≤ S.K",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∀ {d : ℕ}, 1 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ), 0 < K → (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K).Nonempty ∧ IsLUB (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K) (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5 → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "∀ (m : ℕ), 2 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (v : Fin (m + 1)), ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)) ∧ ∀ (v : Fin (m + 1)), v ≠ 0 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "∀ (m : ℕ), 1 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ Filter.Tendsto (fun (K : ℝ) => OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K / K) Filter.atTop (nhds 0)",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K) → d ≤ 2 ∨ G.IsTriangle ∨ G.IsLoopless ∧ G.IsBipartite ∧ ¬G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "∀ {d : ℕ}, 3 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (∃ (v : Fin d), G.Adj v v) → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K"
-    },
-    "statement_sha256": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "650e60ace781311b2616dc3df3f23874a24329961cd0b9adcbb787af82fc9566",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "9255ffb626133f4e252a84eac778f21ac12b9f082d5d3defbf21e1826f3bc9ab",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "6c9eeab7d2c87c3d69cc61ed452ff05fba8eea4ebb63db34f746a81f393a71be",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "a66deb39f631a3d29cc6bb8aee8531b2fd1971cf4087fcb3fd980779fcd61634",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "90a260848fa7b5d322efaf10d313de8777074dc4af050ef0c933a510499d1a3b",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "7c6ea13cae38a52dc4ff8162395faaa716769efc86e8711de020a4d6e98fbaf5",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "989940f8f047a24c2f03acfc6df15cc8dc7870d5adee912b110fb65dbc907b09"
-    },
     "binders": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": 0,
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": 2,
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": 5,
       "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": 2,
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": 0,
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": 5,
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": 2,
       "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": 2,
       "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": 2,
       "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": 4,
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": 5
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": 5
     },
-    "witness_coverage": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "inapplicable",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "required",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "required"
-    },
-    "nonvacuity": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "∃ (d : ℕ) (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∃ (d : ℕ) (_ : 1 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ) (_ : 0 < K), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "∃ (m : ℕ) (_ : 2 ≤ m), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "∃ (m : ℕ) (_ : 1 ≤ m), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K), True",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "∃ (d : ℕ) (_ : 3 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ∃ (v : Fin d), G.Adj v v), True"
-    },
-    "witnesses": {
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_nonvacuous"
+    "definition_tests": {
+      "affirmative": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_centre",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.contains_self",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.every_net_has_law",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_loop",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_parts_nonvacuous",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loop_changes_undercount_order_part_nonvacuous",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_star_connected",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_one_connected",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_edge_nonvacuous",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test"
       ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": [],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_graph_undercount_nonvacuous"
-      ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.model_well_posed_nonvacuous"
-      ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous"
-      ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous"
-      ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_nonvacuous"
-      ],
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_well_defined_nonvacuous"
+      "negative": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg_card",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg_loop",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test_neg",
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test_neg"
       ]
     },
-    "surface": [
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.star",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.count",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.State",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.mk",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.mk",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.e",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.SupportedOn",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ContainsCopy",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsBipartite",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsLoopless",
-      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsTriangle"
-    ],
     "domain_model_surface": [
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected",
@@ -3356,135 +3328,147 @@
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsLoopless",
       "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsTriangle"
     ],
+    "errors": [],
     "footguns": [
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order",
         "details": [
           "Real.sqrt"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
         "details": [
           "tsum"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast",
         "details": [
           "Real.sqrt"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount",
         "details": [
           "Real.sqrt"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
         "details": [
           "SupSet.sSup"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       }
     ],
+    "nonvacuity": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "∃ (d : ℕ) (_ : 3 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ∃ (v : Fin d), G.Adj v v), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "∃ (d : ℕ) (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "∃ (m : ℕ) (_ : 1 ≤ m), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "∃ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (_ : G.Connected) (_ : ¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K), True",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∃ (d : ℕ) (_ : 1 ≤ d) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ) (_ : 0 < K), True"
+    },
+    "ok": true,
     "orphan_instances": [],
     "sanity_theorems": [
       {
@@ -4610,79 +4594,95 @@
         "statement": "∀ (i : Fin 5), OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3.Adj i (i + 1)"
       }
     ],
-    "definition_tests": {
-      "affirmative": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_centre",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.contains_self",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.every_net_has_law",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_loop",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_parts_nonvacuous",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loop_changes_undercount_order_part_nonvacuous",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_star_connected",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_one_connected",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_edge_nonvacuous",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test"
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "016498b06a53ddba78907fda9081dd0166d84c2a25c770b0624b0375773b002e",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "650e60ace781311b2616dc3df3f23874a24329961cd0b9adcbb787af82fc9566",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "989940f8f047a24c2f03acfc6df15cc8dc7870d5adee912b110fb65dbc907b09",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "9255ffb626133f4e252a84eac778f21ac12b9f082d5d3defbf21e1826f3bc9ab",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "a66deb39f631a3d29cc6bb8aee8531b2fd1971cf4087fcb3fd980779fcd61634",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "90a260848fa7b5d322efaf10d313de8777074dc4af050ef0c933a510499d1a3b",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "7c6ea13cae38a52dc4ff8162395faaa716769efc86e8711de020a4d6e98fbaf5",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "6c9eeab7d2c87c3d69cc61ed452ff05fba8eea4ebb63db34f746a81f393a71be"
+    },
+    "statements": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3 ∨ G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ (G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5 → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "(∀ (m : ℕ), 2 ≤ m → ∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (m : ℕ), 2 ≤ m → ∀ (v : Fin (m + 1)) (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v) K) ∧ ∀ (d : ℕ) (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), 3 ≤ d → G.Connected → (∃ (v : Fin d), G.Adj v v) → (∀ (ε : ℝ), 0 < ε → ∀ᶠ (K : ℝ) in Filter.atTop, (1 / 6728 - ε) * K ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "∀ {d : ℕ}, 3 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (∃ (v : Fin d), G.Adj v v) → ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope G ∧ ∀ (K : ℝ), 0 < K → OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "∀ {d : ℕ} (S : OneSelfAnnihilationLoopTurnsSquareRootRate.Net d), (∃! p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p) ∧ (∃! x : Fin d → ℝ, OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady S x) ∧ ∀ (p : OneSelfAnnihilationLoopTurnsSquareRootRate.State d → ℝ), OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary S p → (∀ (m : ℕ), Summable fun (n : OneSelfAnnihilationLoopTurnsSquareRootRate.State d) => ↑(OneSelfAnnihilationLoopTurnsSquareRootRate.count n) ^ m * p n) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal p ≤ S.K",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "∀ (m : ℕ), 2 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ (∀ (v : Fin (m + 1)), ↑(1 / 6728) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)) ∧ ∀ (v : Fin (m + 1)), v ≠ 0 → ↑(1 / 3) ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope ((OneSelfAnnihilationLoopTurnsSquareRootRate.star m).addLoop v)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "∀ (m : ℕ), 1 ≤ m → (∀ (K : ℝ), 30000 ≤ K → |OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K - √(K / Real.pi)| ≤ 202) ∧ Filter.Tendsto (fun (K : ℝ) => OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount (OneSelfAnnihilationLoopTurnsSquareRootRate.star m) K / K) Filter.atTop (nhds 0)",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "∀ {d : ℕ} (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d), G.Connected → (¬∃ (c : ℝ), 0 < c ∧ ∀ᶠ (K : ℝ) in Filter.atTop, c ≤ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K / K) → d ≤ 2 ∨ G.IsTriangle ∨ G.IsLoopless ∧ G.IsBipartite ∧ ¬G.ContainsCopy OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "∀ {d : ℕ}, 1 ≤ d → ∀ (G : OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph d) (K : ℝ), 0 < K → (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K).Nonempty ∧ IsLUB (OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts G K) (OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K) ∧ OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount G K ≤ K"
+    },
+    "surface": [
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.mk",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.Connected",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.addLoop",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.undercounts",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.odeTotal",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.meanTotal",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.count",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.State",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsSteady.mk",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.mk",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.IsStationary.mk",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.inflow",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.e",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.exitRate",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.pairRate",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.SupportedOn",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.Net.K",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF5",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ofEdges",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.undercountSlope",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF4",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF3",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF2",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.patternF1",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.ContainsCopy",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsBipartite",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsLoopless",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.LoopGraph.IsTriangle"
+    ],
+    "witness_coverage": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": "inapplicable",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": "required",
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": "required"
+    },
+    "witnesses": {
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.linear_undercount": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.linear_undercount_nonvacuous"
       ],
-      "negative": [
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.K_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.addLoop_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.connected_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.containsCopy_test_neg_card",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.count_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.e_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.exitRate_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.inflow_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isBipartite_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isLoopless_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isStationary_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isSteady_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.isTriangle_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.loopGraph_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.meanTotal_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.net_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.odeTotal_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.ofEdges_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.pairRate_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF1_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF2_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF3_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF4_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.patternF5_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_test_neg_loop",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.supportedOn_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercountSlope_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.undercounts_test_neg",
-        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_test_neg"
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.loop_changes_undercount_order": [],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.looped_graph_undercount": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.looped_graph_undercount_nonvacuous"
+      ],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.model_well_posed": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.model_well_posed_nonvacuous"
+      ],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_loop_contrast": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_loop_contrast_nonvacuous"
+      ],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.star_undercount": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.star_undercount_nonvacuous"
+      ],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.sublinear_undercount_graphs": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.sublinear_undercount_graphs_nonvacuous"
+      ],
+      "OneSelfAnnihilationLoopTurnsSquareRootRate.worstUndercount_well_defined": [
+        "OneSelfAnnihilationLoopTurnsSquareRootRate.Sanity.worstUndercount_well_defined_nonvacuous"
       ]
     }
   }
