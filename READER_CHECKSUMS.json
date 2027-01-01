@@ -76,10 +76,10 @@
     },
     {
       "path": "sources/proof.md",
-      "source_sha256": "8afd07bee3987f2f08ae6fb0e4e1790ef0ca598faf70f97272b23839bb9eb380",
-      "source_lines": 401,
-      "reader_sha256": "2a087ec92f5500a32c5ddba2f832ba3858e03d831c2a44dafab502216dcb0d36",
-      "reader_lines": 403,
+      "source_sha256": "aa201836b89e8629cd15bde7bab4b0d885465e872ed036997ba00be2698a5e56",
+      "source_lines": 419,
+      "reader_sha256": "0bc6e2d2ccb776723839070298914d5bd0f73c4b4bbd5ebd7298bc50a997d8c7",
+      "reader_lines": 421,
       "summary": "standalone reader metadata export"
     }
   ]

@@ -178,6 +178,24 @@ In both cases Under_G(K) <= K, since E T <= K. So the undercount has exact order
    - Sections 2 and 3: for a few small rates it solves the stationary equations on a truncated box in floating-point arithmetic, and evaluates selected inequalities there. For F1 these are the balance of W, the variance bound of Lemma 1 and some of the inequalities in Steps 2-4. For an inner edge ij it is the bound on F in Step 4. For F5 these are the balance of W behind (3.1), the inequalities (3.2) and (3.3), and the bound on P(D = 1). It does not test (3.4) as stated, nor the rate-equation bounds (2.5) and (3.5).
    - Growth: it simulates F1-F4 at three values of K with one choice of eta and C. For F5 with c_0j = infinity it solves a truncated chain for (N_b,D) at three values of K. It compares the results with a number computed from a truncated chain for D alone, in which N_b/K is replaced by a constant that solves a fixed-point equation. It also compares this number, at the rates of Section 3 with eps = 1/58, with 1/6728. That the original chain converges to this simplified model is neither proved nor tested.
    - Constants: it recomputes 25/2, 29 and 1/6728 of Section 3 exactly, and evaluates the inequality of Lemma A.4 on a finite grid in floating-point arithmetic.
+4. This remark makes the description of F5 at the beginning precise. It is only an explanation, and the proof does not use it. Take the rates of Section 3 with eps < 1/29. For large K, and with H large enough and s small enough depending on K, the loop removes more molecules of the centre in the chain than in the rate equation, the reaction 0b removes fewer, and b is abundant in both. Below, o(1) refers to the limit H -> infinity, s -> 0 with K fixed.
+   - *The loop.* It removes molecules of 0 at mean rate 2Kq in the chain and at rate 2K x_0^2 in the rate equation. By (3.4), q >= eps/116 - delta/29, and by Step 4, x_0 <= eps/2 + o(1). So 2K(q - x_0^2) >= (eps/58 - eps^2/2) K - 2K delta/29 - o(1). Here delta -> 0 as K -> infinity, and eps/58 - eps^2/2 > 0 because eps < 1/29. Since N_0(N_0-1) vanishes unless N_0 >= 2, the bound on q is the sense in which states with at least two molecules of the centre occur often enough.
+   - *The mean of N_j.* We show m_j = E N_j <= 1/eps + o(1). Let M = max(N_j - N_0, 0), and let J be the event that N_0 >= 1 and N_j >= 1. Then P(J) <= E[N_0 N_j] <= k_j/H = o(1). Outside J one of N_0, N_j is 0, and N_j = M. There a birth of j raises M by 1 if N_0 = 0 and leaves M = 0 if N_0 >= 1. A birth of 0 lowers M by 1 if M >= 1, and a death of j lowers M. A death of 0, a removal along 0b and a loop removal need N_0 >= 1 and leave M = 0. A removal along 0j never changes N_j - N_0. A removal along another edge changes M by at most 2, so these removals contribute at most s E[T^2 (4T+4)] = o(1) to the balance of M^2. On J, the events other than removals along 0j contribute at most a polynomial in T whose coefficients depend on K but not on H. As the moments of T are bounded by those of a Poisson(K) variable and P(J) = o(1), the Cauchy-Schwarz inequality makes this contribution o(1). So the balance of M^2 gives
+
+         0 <= E[k_j (2M+1) - k_0 (2M-1) 1{M >= 1}] + o(1) <= -2(k_0 - k_j) E M + k_0 + k_j + o(1).
+
+     As k_0 - k_j = eps K/4 and k_0 + k_j <= K/2, E M <= 1/eps + o(1). Finally m_j <= E M + E[T ; J] = E M + o(1).
+   - *The reaction 0b.* Subtract the balances of N_0 and N_j, and likewise the equations of 0 and j. Since c_0b = 1,
+
+         k_0 - k_j = m_0 - m_j + E[N_0 N_b] + 2Kq + (a term of absolute value at most 2 sigma),
+         k_0 - k_j = x_0 - x_j + x_0 x_b + 2K x_0^2 + o(1).
+
+     Hence, as m_0 >= 0 and x_j >= 0,
+
+         x_0 x_b - E[N_0 N_b] >= 2K(q - x_0^2) - m_j - x_0 - 2 sigma - o(1) >= (eps/58 - eps^2/2) K - o(K),
+
+     where o(K) refers to K -> infinity, with H large enough and s small enough for each K. At eps = 1/58 the right side is K/6728 - o(K), which is positive for large K. This bound says nothing for small K, where it may be negative.
+   - *The leaf b is abundant.* The balance of N_0 gives E[N_0 N_b] <= k_0, and then the balance of N_b gives E N_b >= k_b - k_0 - 2 sigma >= K/4 - rs - 2 sigma. In the rate equation x_b >= K/2 - o(1) by Step 4.
 4. In Theorem 1(b) the extra flux through the loop is taken from the reaction of 0 with b. The proof does not need this, and here is the reason. Take eps = 1/58 and H and s as in the Conclusion of Section 3. The balances of N_0 and N_j, and the same difference of the rate equations, give
 
         x_0 x_b - E[N_0 N_b] >= 2K(q - x_0^2) - m_j - x_0 - 2 sigma - o(1).
