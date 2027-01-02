@@ -32,8 +32,8 @@ subgraph of `G`, not necessarily induced.
 The package proves **8 of 8** compared theorems. They are stated in `Challenge.lean`, exported by
 `Solution.lean` and listed in `comparator.json`. There is no `sorry` outside `Challenge.lean`, no
 `native_decide` and no hypothesis taken from the literature. The only axioms are `propext`,
-`Classical.choice` and `Quot.sound`. `Verify.lean` prints 610 axiom reports, for
-theorems, for fields of structures that are themselves proofs, and for the equation, injectivity and size lemmas
+`Classical.choice` and `Quot.sound`. `Verify.lean` prints 610 axiom reports, for declarations listed in it:
+theorems, fields of structures that are themselves proofs, and equation, injectivity, size and congruence lemmas
 that Lean generates. It queries no definition on its own. `Sanity.lean` has 78 theorems. The audit in
 `fidelity.json` grades 9 claims. Two of them are the two
 numbered lower bounds in `linear_undercount`, which also states the common upper bound. So the 9 claims rest on the

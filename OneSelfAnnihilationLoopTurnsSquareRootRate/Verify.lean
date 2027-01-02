@@ -10,7 +10,7 @@ public import OneSelfAnnihilationLoopTurnsSquareRootRate
 /-!
 # Axioms
 
-The axioms used by every public theorem of the library, the compared theorems and the sanity tests included.
+The axioms used by each declaration explicitly listed below, including the compared theorems and the sanity tests.
 -/
 
 #print axioms OneSelfAnnihilationLoopTurnsSquareRootRate.Balanced.eq

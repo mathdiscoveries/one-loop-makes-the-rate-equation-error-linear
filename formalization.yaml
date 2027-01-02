@@ -350,7 +350,7 @@ sources:
   relationship: background
   author_endorsement: n/a
   note: Queueing Systems 106 (2024), 285-331. It proves a heavy-traffic limit of the queue lengths when each match
-    takes one item of every class and waiting items leave.
+    takes one item of every class and waiting items leave. The abstract, the related work and Theorem 1 were read.
 - title: Diffusion models for double-ended queues with renewal arrival processes
   authors:
   - Xin Liu
