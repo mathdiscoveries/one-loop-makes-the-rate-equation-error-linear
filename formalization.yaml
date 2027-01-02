@@ -37,7 +37,7 @@ sources:
 - title: An all-or-nothing law for rate-equation error in pairwise co-removal networks
   authors:
   - Tyler B. Hughes
-  id: growing-cell-ode-accuracy-dimensional-thresholds-synthesis
+  id: An all-or-nothing law for rate-equation error in pairwise co-removal networks (not published)
   type: paper
   location: Unpublished manuscript "An all-or-nothing law for rate-equation error in pairwise co-removal networks",
     proposition "A linear underestimate"
@@ -46,8 +46,7 @@ sources:
   note: The F1 case of linear_undercount independently proves the proposition "A linear underestimate". For every finite
     graph G that contains a path on three distinct vertices with a loop at an end vertex, the lower limit of Under_G(K)/K
     as K tends to infinity is at least 1/3. The earlier manuscript proves this in writing only. The Lean proof here uses
-    a different argument. The identifier is the slug of that manuscript and keeps the name of the question
-    from which it began. The work whose identifier ends in thresholds-prove is another one.
+    a different argument.
 - title: Validity of rate equation results for reaction rates in reaction networks with fluctuations
   authors:
   - Adina Lederhendler
@@ -430,7 +429,7 @@ related_formalizations:
     Taylor, Profile, StarUpper, StarLower and Forest are adapted from it. Its result on star-loop forests and its bound
     for one star are star_loop_forest_undercount and one_star_undercount here. The square-root law for stars in star_undercount,
     star_loop_contrast and loop_changes_undercount_order is the case of one star. The present package does not import
-    it. The identifier is the slug of that package.
+    it.
 - title: A factor-two flux law and dimensional thresholds for rate-equation error in a growing cell
   id: "A factor-two flux law and dimensional thresholds for rate-equation error in a growing cell (not published)"
   relationship: adapts
@@ -440,14 +439,14 @@ related_formalizations:
     species from three on, that work also gives networks with the pattern F1 for which the lower limit
     of the undercount over K is at least 1/3. For
     two species, with self-removal allowed, it states that the worst undercount is o(K). That is not used here. The present
-    package does not import it. The identifier is the slug of that package.
+    package does not import it.
 - title: An all-or-nothing law for rate-equation error in pairwise co-removal networks
   id: "An all-or-nothing law for rate-equation error in pairwise co-removal networks (not published)"
   relationship: independent
   note: An earlier work by the same author on the same stochastic model, with a Lean 4 package. It states that the
     lower limit of Under_G(K)/K is at least 1/3 for every graph G that contains the pattern F1, which is the case F1 of linear_undercount
     here. That statement has a written proof there and is not in its Lean package. No module is adapted from it, and the
-    proof here is another one. The identifier is the slug of that work, the same as in its entry under sources.
+    proof here is another one.
 status:
   scope: All 8 compared statements, without external hypotheses.
   sorry_count: 0

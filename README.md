@@ -33,7 +33,8 @@ The package proves **8 of 8** compared theorems. They are stated in `Challenge.l
 `Solution.lean` and listed in `comparator.json`. There is no `sorry` outside `Challenge.lean`, no
 `native_decide` and no hypothesis taken from the literature. The only axioms are `propext`,
 `Classical.choice` and `Quot.sound`. `Verify.lean` prints 610 axiom reports, for
-theorems, definitions and generated names, and `Sanity.lean` has 78 theorems. The audit in
+theorems, for fields of structures that are themselves proofs, and for the equation, injectivity and size lemmas
+that Lean generates. It queries no definition on its own. `Sanity.lean` has 78 theorems. The audit in
 `fidelity.json` grades 9 claims. Two of them are the two
 numbered lower bounds in `linear_undercount`, which also states the common upper bound. So the 9 claims rest on the
 8 theorems.
@@ -139,7 +140,7 @@ The library files are in `OneSelfAnnihilationLoopTurnsSquareRootRate/`:
   + O(1)"* (not published). An earlier work by the same author.
   star_loop_forest_undercount and one_star_undercount formalize its result on star-loop forests and its bound
   for one star. The square-root law for stars in star_undercount, star_loop_contrast and
-  loop_changes_undercount_order is the case of one star. The identifier is the slug of that work. Generated
+  loop_changes_undercount_order is the case of one star. Generated
   and checked by AI systems. No human mathematician has yet refereed the proof.
 - **Tyler B. Hughes** (2026), *"A factor-two flux law and dimensional thresholds for rate-equation error in a
   growing cell"* (not published). An earlier work by the same
@@ -147,13 +148,13 @@ The library files are in `OneSelfAnnihilationLoopTurnsSquareRootRate/`:
   rate-equation state exist and are unique, and IsStationary.var_coord_le adapts its use of the resolvent
   equation. For every number of species from three on it also gives networks, with the pattern F1, for which
   the lower limit of the undercount over K is at least 1/3. For two species, with self-removal allowed, it states that the worst undercount is
-  o(K). That result is not used here. The identifier is the slug of that work. Generated and checked by AI systems. No human
+  o(K). That result is not used here. Generated and checked by AI systems. No human
   mathematician has yet refereed the proof.
 - **Tyler B. Hughes** (2026), *"An all-or-nothing law for rate-equation error in pairwise co-removal
   networks"* (not published). An earlier work by the same author
   on the same stochastic model. It states that the lower limit of Under_G(K)/K is at least 1/3 for every
   graph G that contains the pattern F1, with a written proof and no Lean proof. This is the case F1 of linear_undercount.
-  No Lean module is adapted from it, and the proof here is another one. The identifier is the slug of that work.
+  No Lean module is adapted from it, and the proof here is another one.
   Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 - **Adina Lederhendler and Ofer Biham** (2008), *"Validity of rate equation results for reaction rates in
   reaction networks with fluctuations"* (`https://doi.org/10.1103/PhysRevE.78.041105`). Physical Review E 78,
@@ -283,4 +284,4 @@ lake env lean OneSelfAnnihilationLoopTurnsSquareRootRate/Verify.lean
 
 Companion page: https://mathdiscoveries.org/results/one-loop-makes-the-rate-equation-error-linear
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
+Note: `READER_CHECKSUMS.json` lists shipped files whose bytes differ from the audited source file: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source. Where there is a folder `paper/`, its own `README.md` names the files there that are copies.
